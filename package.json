@@ -1,0 +1,12 @@
+{
+  "name": "seadusetolk",
+  "version": "0.1.0",
+  "description": "Seaduste ja valitsuse otsuste lahtiselgitaja lihtsas eesti keeles",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

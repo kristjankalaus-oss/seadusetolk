@@ -1,0 +1,6 @@
+# Näidis Caddy seadistus (automaatne tasuta HTTPS)
+# Asenda seadusetolk.ee oma domeeniga
+
+seadusetolk.ee {
+    reverse_proxy 127.0.0.1:3456
+}

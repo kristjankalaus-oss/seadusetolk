@@ -1,0 +1,442 @@
+<!doctype html>
+<html lang="et">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SeaduseTõlk — Eesti seadused lihtsas keeles (1991–2026)</title>
+    <meta
+      name="description"
+      content="Tõlgime Eesti seadused ja Riigikogu eelnõud lihtsas keeles arusaadavaks: miks seadus vastu võeti, mis muutub ning milliste sissetulekute saajate rahakotti see kõige rohkem mõjutab."
+    />
+    <meta property="og:title" content="SeaduseTõlk — Eesti seadused lihtsas keeles" />
+    <meta
+      property="og:description"
+      content="Mida uus seadus sinu rahakoti jaoks tegelikult muudab? Neutraalne ja faktipõhine ülevaade 1991–2026."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="/" class="brand" aria-label="SeaduseTõlk avaleht">
+          <span class="brand-mark" aria-hidden="true">§</span>
+          <span class="brand-text">
+            <strong>SeaduseTõlk</strong>
+            <small>Otsused lihtsas keeles</small>
+          </span>
+        </a>
+
+        <nav class="main-nav" aria-label="Peamine navigeerimine">
+          <button type="button" class="nav-btn is-active" data-view="feed">Seaduste voog</button>
+          <button type="button" class="nav-btn" data-view="analytics">Ajalugu &amp; graafikud (1991–2026)</button>
+        </nav>
+
+        <div class="header-actions">
+          <span id="ai-status-pill" class="status-pill status-pill--demo" title="AI analüüsi olek">
+            Demorežiim
+          </span>
+          <button type="button" id="open-analyze-btn" class="btn btn--primary">
+            + Analüüsi seadust
+          </button>
+          <button type="button" id="open-settings-btn" class="btn btn--icon" aria-label="AI seaded" title="AI seaded">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="3"></circle>
+              <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+            </svg>
+          </button>
+          <button type="button" id="theme-toggle-btn" class="btn btn--icon" aria-label="Vaheta heledat ja tumedat teemat" title="Vaheta teemat">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <div id="view-feed">
+        <section class="hero">
+          <div class="container">
+            <div class="hero-content">
+              <p class="eyebrow">Neutraalne &amp; faktipõhine ülevaade</p>
+              <h1>Mida uus seadus <span>sinu jaoks</span> tegelikult muudab?</h1>
+              <p class="hero-lead">
+                Tõlgime riigi otsused ja seaduseelnõud juriidilisest keelest arusaadavaks — miks see tehti, mis muutub ning milliste sissetulekute saajate rahakotti see kõige rohkem mõjutab.
+              </p>
+            </div>
+
+            <div class="controls-panel">
+              <div class="search-row">
+                <div class="search-field">
+                  <svg class="search-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <path d="m21 21-4.3-4.3"></path>
+                  </svg>
+                  <input
+                    type="search"
+                    id="search-input"
+                    placeholder="Otsi seadust, aastat, erakonda või märksõna (nt automaks, 2018, EL direktiiv)..."
+                    aria-label="Otsi seadust"
+                  />
+                </div>
+
+                <select id="category-filter" aria-label="Filtreeri valdkonna järgi">
+                  <option value="all">Kõik valdkonnad</option>
+                  <option value="Maksud">Maksud</option>
+                  <option value="Liiklus">Liiklus</option>
+                  <option value="Pere ja sotsiaal">Pere ja sotsiaal</option>
+                  <option value="Eluase">Eluase</option>
+                  <option value="Ettevõtlus">Ettevõtlus</option>
+                  <option value="Haridus">Haridus</option>
+                  <option value="Keskkond">Keskkond</option>
+                  <option value="Muu">Muu</option>
+                </select>
+
+                <select id="origin-filter" aria-label="Filtreeri päritolu järgi">
+                  <option value="all">Kõik päritolud</option>
+                  <option value="siseriiklik">Eesti algatus</option>
+                  <option value="el_direktiiv">EL-i direktiiv</option>
+                  <option value="osaliselt_el">Segapäritolu (EL + Eesti)</option>
+                </select>
+              </div>
+
+              <div class="persona-bar">
+                <span class="persona-label">Vali aasta:</span>
+                <div class="year-filter-controls">
+                  <div id="feed-year-chips" class="chips" role="group" aria-label="Vali aasta">
+                    <!-- täidetakse JS-iga -->
+                  </div>
+                  <select id="feed-year-select" class="year-inline-select" aria-label="Vali ükskõik milline aasta 1991–2026"></select>
+                </div>
+              </div>
+
+              <div class="persona-bar">
+                <span class="persona-label">Sinu sissetulek (bruto):</span>
+                <div id="persona-chips" class="chips" role="group" aria-label="Vali sissetulekugrupp">
+                  <!-- täidetakse JS-iga -->
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="feed-section">
+          <div class="container">
+            <div class="feed-meta">
+              <p id="results-count" class="results-count">Laadin seadusi...</p>
+              <div class="legend" aria-label="Mõju värvide selgitus">
+                <span class="legend-item"><i class="dot dot--winner"></i> Võitja</span>
+                <span class="legend-item"><i class="dot dot--loser"></i> Kaotaja</span>
+                <span class="legend-item"><i class="dot dot--neutral"></i> Neutraalne / segane</span>
+              </div>
+            </div>
+
+            <div id="laws-sections" class="laws-sections" aria-live="polite">
+              <!-- aastate ja staatuste kaupa sektsioonid täidetakse JS-iga -->
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <div id="view-analytics" hidden>
+        <section class="analytics-section">
+          <div class="container">
+            <div class="analytics-header">
+              <p class="eyebrow">Ajalooline ülevaade · 1991–2026</p>
+              <h1>Kelle rahakotti on seadused aastate jooksul mõjutanud?</h1>
+              <p class="hero-lead">
+                Andmepõhine koondvaade taasiseseisvumisest tänaseni — võrdle sissetulekugruppe, aastaid, valitsuskoalitsioone ning seaduste päritolu (Eesti algatus vs Euroopa Liidu direktiivid).
+              </p>
+              <div id="methodology-banner" class="methodology-banner"></div>
+            </div>
+
+            <!-- 1. Kogu perioodi koondgraafik -->
+            <article class="chart-card">
+              <div class="chart-card-head">
+                <div>
+                  <h2>1. Kogu periood (1991–2026): mõju sissetulekugruppidele</h2>
+                  <p class="chart-subtitle">Mitu analüüsitud seadust tõi igale sissetulekugrupile rahalise võidu, neutraalse mõju või lisakulu.</p>
+                </div>
+                <div class="legend">
+                  <span class="legend-item"><i class="dot dot--winner"></i> Võit (+)</span>
+                  <span class="legend-item"><i class="dot dot--neutral"></i> Neutraalne</span>
+                  <span class="legend-item"><i class="dot dot--loser"></i> Kaotus (−)</span>
+                </div>
+              </div>
+              <div id="overall-chart" class="stacked-chart"></div>
+            </article>
+
+            <!-- 2. Aastate kaupa analüüs ja ajatelg -->
+            <article class="chart-card">
+              <div class="chart-card-head">
+                <div>
+                  <h2>2. Aastate kaupa analüüs (1991–2026)</h2>
+                  <p class="chart-subtitle">Vali ajateljelt aasta, et näha just sel aastal jõustunud seaduste mõju rahakotile.</p>
+                </div>
+                <div class="year-picker-wrap">
+                  <label for="year-select" class="sr-only">Vali aasta</label>
+                  <select id="year-select"></select>
+                </div>
+              </div>
+              <div id="timeline-strip" class="timeline-strip" aria-label="Ajatelg 1991–2026"></div>
+              <div id="year-detail-panel" class="year-detail-panel"></div>
+            </article>
+
+            <!-- 3. Seaduste päritolu: Eesti algatus vs Euroopa Liit -->
+            <article class="chart-card">
+              <div class="chart-card-head">
+                <div>
+                  <h2>3. Seaduste päritolu: Eesti siseriiklik algatus vs Euroopa Liidu direktiivid</h2>
+                  <p class="chart-subtitle">Põhineb ametlike seletuskirjade jaotisel „Seos Euroopa Liidu õigusega“.</p>
+                </div>
+              </div>
+              <div id="origin-summary" class="origin-summary"></div>
+              <div id="origin-comparison" class="origin-comparison"></div>
+            </article>
+
+            <!-- 4. Erakondade koondvõrdlus: madal/keskmine vs kõrge/ettevõtlustulu -->
+            <article class="chart-card">
+              <div class="chart-card-head">
+                <div>
+                  <h2>4. Kõik erakonnad ühes vaates: kelle rahakotti toetati sagedamini?</h2>
+                  <p class="chart-subtitle">
+                    Võrdlus kõigi analüüsitud aastate (1991–2026) lõikes: kui sageli on erakonna valitsusajal vastu võetud seadused toonud positiivse mõju madalama/keskmise sissetulekuga inimestele (≤ 2500 €) võrreldes kõrge sissetuleku ja ettevõtlus-/kapitalitulu saajatega.
+                  </p>
+                </div>
+              </div>
+              <div id="party-overview-grid" class="party-overview-grid">
+                <div id="party-quadrant-wrap" class="quadrant-wrap"></div>
+                <div id="party-compare-table" class="party-compare-list"></div>
+              </div>
+            </article>
+
+            <!-- 5. Erakondade ja koalitsioonide detailvaade -->
+            <article class="chart-card">
+              <div class="chart-card-head">
+                <div>
+                  <h2>5. Erakonna detailvaade ja aluseks olevad seadused</h2>
+                  <p class="chart-subtitle">
+                    Eestis võtavad seadusi vastu koalitsioonid. Vali erakond, et näha täpseid seadusi, millel ülaltoodud graafik põhineb.
+                  </p>
+                </div>
+              </div>
+              <div id="party-chips" class="chips" role="group" aria-label="Vali erakond"></div>
+              <div id="party-chart-panel" class="party-chart-panel"></div>
+            </article>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>
+          <strong>Oluline teade:</strong> SeaduseTõlk pakub informatiivseid, lihtsustatud kokkuvõtteid avalike õigusaktide ja seletuskirjade põhjal. See ei ole õigusabi — enne oluliste otsuste tegemist kontrolli alati ametlikku teksti
+          <a href="https://www.riigiteataja.ee" target="_blank" rel="noopener noreferrer">Riigi Teatajast</a>.
+          · <button type="button" id="open-methodology-btn" class="link-btn">Metoodika ja privaatsus</button>
+        </p>
+      </div>
+    </footer>
+
+    <!-- Seaduse detailvaate modal -->
+    <dialog id="law-detail-dialog" class="modal modal--wide" aria-labelledby="detail-title">
+      <div class="modal-header">
+        <div>
+          <div id="detail-badges" class="card-badges"></div>
+          <h2 id="detail-title"></h2>
+          <p id="detail-code" class="detail-code"></p>
+        </div>
+        <button type="button" class="btn btn--icon modal-close" data-close-modal aria-label="Sulge aken">✕</button>
+      </div>
+      <div id="detail-body" class="modal-body"></div>
+      <div class="modal-footer">
+        <div id="detail-footer-left" class="modal-footer-left"></div>
+        <div class="modal-footer-right">
+          <button type="button" id="copy-link-btn" class="btn btn--ghost">Kopeeri link</button>
+          <button type="button" id="report-error-btn" class="btn btn--ghost">Teata veast</button>
+          <button type="button" id="delete-law-btn" class="btn btn--danger" hidden>Kustuta analüüs</button>
+          <button type="button" class="btn btn--primary" data-close-modal>Sulge</button>
+        </div>
+      </div>
+    </dialog>
+
+    <!-- Uue seaduse analüüsimise modal -->
+    <dialog id="analyze-dialog" class="modal" aria-labelledby="analyze-title">
+      <div class="modal-header">
+        <div>
+          <h2 id="analyze-title">Analüüsi seadust või eelnõu</h2>
+          <p class="modal-subtitle">Kleebi seletuskirja tekst, sisesta link või vali värske eelnõu Riigikogust.</p>
+        </div>
+        <button type="button" class="btn btn--icon modal-close" data-close-modal aria-label="Sulge aken">✕</button>
+      </div>
+
+      <form id="analyze-form" class="modal-body">
+        <div class="tabs" role="tablist">
+          <button type="button" class="tab is-active" data-tab="text" role="tab" aria-selected="true">Kleebi tekst</button>
+          <button type="button" class="tab" data-tab="url" role="tab" aria-selected="false">Veebilink (URL)</button>
+          <button type="button" class="tab" data-tab="riigikogu" role="tab" aria-selected="false">Riigikogu eelnõud</button>
+        </div>
+
+        <div id="tab-panel-text" class="tab-panel">
+          <div class="field-header">
+            <label for="law-text-input">Seaduse või seletuskirja tekst</label>
+            <button type="button" id="fill-sample-btn" class="link-btn">Täida näidiseelnõuga</button>
+          </div>
+          <textarea
+            id="law-text-input"
+            rows="8"
+            placeholder="Kleebi siia seaduseelnõu, seletuskirja või valitsuse otsuse tekst..."
+          ></textarea>
+        </div>
+
+        <div id="tab-panel-url" class="tab-panel" hidden>
+          <label for="law-url-input">Seaduse või eelnõu veebiaadress</label>
+          <input
+            type="url"
+            id="law-url-input"
+            placeholder="https://www.riigiteataja.ee/akt/..."
+          />
+          <p class="field-hint">Server laeb lehe teksti automaatselt alla ja analüüsib selle lihtkeelde.</p>
+        </div>
+
+        <div id="tab-panel-riigikogu" class="tab-panel" hidden>
+          <div class="field-header">
+            <label>Värsked eelnõud Riigikogu avaandmetest</label>
+            <button type="button" id="refresh-riigikogu-btn" class="link-btn">Laadi uuesti</button>
+          </div>
+          <div id="riigikogu-list" class="riigikogu-list">
+            <p class="field-hint">Vajuta „Laadi uuesti“, et pärida Riigikogu avalikust API-st viimased eelnõud.</p>
+          </div>
+        </div>
+
+        <div id="analyze-mode-notice" class="notice-box"></div>
+        <div id="analyze-error" class="error-box" hidden></div>
+
+        <div class="modal-footer modal-footer--inline">
+          <button type="button" class="btn btn--ghost" data-close-modal>Loobu</button>
+          <button type="submit" id="analyze-submit-btn" class="btn btn--primary">
+            Analüüsi ja lisa lehele
+          </button>
+        </div>
+      </form>
+    </dialog>
+
+    <!-- Veateate / parandusettepaneku modal -->
+    <dialog id="report-dialog" class="modal modal--narrow" aria-labelledby="report-title">
+      <div class="modal-header">
+        <div>
+          <h2 id="report-title">Teata faktiveast või paku parandust</h2>
+          <p id="report-law-label" class="modal-subtitle"></p>
+        </div>
+        <button type="button" class="btn btn--icon modal-close" data-close-modal aria-label="Sulge aken">✕</button>
+      </div>
+      <form id="report-form" class="modal-body">
+        <label for="report-message-input">Mis vajab parandamist või täpsustamist?</label>
+        <textarea
+          id="report-message-input"
+          rows="4"
+          required
+          minlength="10"
+          placeholder="Kirjelda täpselt, milline fakt, number või mõjuhinnang on ebatäpne..."
+        ></textarea>
+
+        <label for="report-source-input">Viide algallikale (valikuline)</label>
+        <input
+          type="url"
+          id="report-source-input"
+          placeholder="https://www.riigiteataja.ee/..."
+        />
+
+        <div id="report-error" class="error-box" hidden></div>
+
+        <div class="modal-footer modal-footer--inline">
+          <button type="button" class="btn btn--ghost" data-close-modal>Loobu</button>
+          <button type="submit" id="report-submit-btn" class="btn btn--primary">Saada parandus</button>
+        </div>
+      </form>
+    </dialog>
+
+    <!-- Metoodika ja privaatsuse modal -->
+    <dialog id="methodology-dialog" class="modal" aria-labelledby="methodology-title">
+      <div class="modal-header">
+        <div>
+          <h2 id="methodology-title">Metoodika, allikad ja privaatsus</h2>
+          <p class="modal-subtitle">Kuidas SeaduseTõlk töötab ja kuidas hoitakse erapooletust.</p>
+        </div>
+        <button type="button" class="btn btn--icon modal-close" data-close-modal aria-label="Sulge aken">✕</button>
+      </div>
+      <div class="modal-body">
+        <section class="detail-section">
+          <h3>Algallikad</h3>
+          <p>
+            Kõik analüüsid tuginevad Eesti avalikele õigusaktidele (Riigi Teataja, Riigikogu eelnõude infosüsteem ja ametlikud seletuskirjad). Eesti autoriõiguse seaduse § 5 kohaselt on õigusaktid ja ametlikud seletuskirjad vabalt kasutatavad.
+          </p>
+        </section>
+        <section class="detail-section">
+          <h3>Rahakotimõju hindamine (sissetulekugrupid)</h3>
+          <p>
+            Võitjate ja kaotajate hindamisel vaadatakse iga seaduse otsest rahalist mõju neljale grupile: madal sissetulek (kuni 1200 € bruto), keskmine sissetulek (1200–2500 €), kõrge sissetulek (üle 2500 €) ning ettevõtlus- ja kapitalitulu. Arvestatakse nii absoluutset eurosummat kui ka protsentuaalset mõju eelarvele.
+          </p>
+        </section>
+        <section class="detail-section">
+          <h3>Erakonnad ja Euroopa Liidu päritolu</h3>
+          <p>
+            Eestis võtavad seadusi vastu valitsuskoalitsioonid. Erakondade graafikud arvutatakse erapooletult andmebaasis olevate seaduste põhjal — subjektiivseid hindeid ei anta. Seaduse päritolu (Eesti siseriiklik algatus vs EL-i direktiiv) määratakse seletuskirja ametliku EL-i õigusega seose alusel.
+          </p>
+        </section>
+        <section class="detail-section">
+          <h3>Privaatsus ja küpsised</h3>
+          <p>
+            SeaduseTõlk ei kasuta jälgimisküpsiseid ega kogu külastajate isikuandmeid. Kui lisad Seadetes oma Gemini API võtme, salvestatakse see ainult sinu enda brauserisse (<code>localStorage</code>).
+          </p>
+        </section>
+      </div>
+      <div class="modal-footer">
+        <span class="detail-code">SeaduseTõlk · Avatud kodanikualgatus</span>
+        <button type="button" class="btn btn--primary" data-close-modal>Sain aru</button>
+      </div>
+    </dialog>
+
+    <!-- AI seadete modal -->
+    <dialog id="settings-dialog" class="modal modal--narrow" aria-labelledby="settings-title">
+      <div class="modal-header">
+        <div>
+          <h2 id="settings-title">AI-analüüsi seaded</h2>
+          <p class="modal-subtitle">Ühenda tasuta Gemini API, et analüüsida päris seadustekste.</p>
+        </div>
+        <button type="button" class="btn btn--icon modal-close" data-close-modal aria-label="Sulge aken">✕</button>
+      </div>
+
+      <form id="settings-form" class="modal-body">
+        <div id="server-key-notice" class="notice-box" hidden>
+          Serveril on keskkonnamuutuja <code>GEMINI_API_KEY</code> juba seadistatud — päris AI töötab automaatselt.
+        </div>
+
+        <label for="gemini-key-input">Gemini API võti (valikuline)</label>
+        <input
+          type="password"
+          id="gemini-key-input"
+          placeholder="AIza..."
+          autocomplete="off"
+        />
+        <p class="field-hint">
+          Võti salvestatakse ainult sinu brauserisse (<code>localStorage</code>). Tasuta võtme saad luua lehelt
+          <a href="https://aistudio.google.com/apikey" target="_blank" rel="noopener noreferrer">Google AI Studio</a>.
+          Ilma võtmeta töötab rakendus lokaalses demorežiimis.
+        </p>
+
+        <div class="modal-footer modal-footer--inline">
+          <button type="button" id="clear-key-btn" class="btn btn--ghost">Eemalda võti</button>
+          <button type="submit" class="btn btn--primary">Salvesta</button>
+        </div>
+      </form>
+    </dialog>
+
+    <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+    <script src="/app.js" type="module"></script>
+  </body>
+</html>

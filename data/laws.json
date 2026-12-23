@@ -1,0 +1,918 @@
+[
+  {
+    "id": "tulumaks-maksukuur-2026",
+    "year": 2026,
+    "government": "Kallase III / Michali valitsus",
+    "parties": ["Reformierakond", "Eesti 200", "Sotsiaaldemokraadid"],
+    "origin": "siseriiklik",
+    "originNote": "Eesti valitsuse ja Riigikogu siseriiklik maksupoliitiline otsus (EL ei reguleeri üksikisiku tulumaksu).",
+    "title": "Maksuküüru kaotamine ja ühtne maksuvaba tulu 700 €",
+    "code": "RT I, 30.06.2023, 107 (muudetud 2024)",
+    "status": "Jõustunud",
+    "effectiveDate": "01.01.2026",
+    "category": "Maksud",
+    "sourceUrl": "https://www.riigiteataja.ee/akt/130062023107",
+    "sourceLabel": "Riigi Teataja",
+    "analyzedAt": "2026-12-20",
+    "isSample": true,
+    "oneLineSummary": "Kõigile palgatöötajatele hakkas kehtima ühtne 700-eurone igakuine maksuvaba tulu sõltumata palga suurusest, kaotades senise astmelise vähenemise ehk „maksuküüru“.",
+    "whyPassed": "Seletuskirja kohaselt oli eesmärk muuta tulumaksusüsteem lihtsaks ja läbipaistvaks, vähendada keskmise palga teenijate ebaproportsionaalselt kõrget marginaalset maksukoormust ning suurendada motivatsiooni rohkem teenida.",
+    "keyChanges": [
+      {
+        "title": "Ühtne 700 € maksuvaba tulu kõigile",
+        "detail": "Varem hakkas 654-eurone maksuvaba tulu vähenema alates 1200 € brutopalgast ja kadus 2100 € juures. Nüüd jääb 700 € maksuvabaks igas palgavahemikus."
+      },
+      {
+        "title": "Pensionäridele jääb eraldi maksuvaba tulu",
+        "detail": "Vanaduspensioniealistele kehtib jätkuvalt keskmise vanaduspensioni suurune maksuvaba tulu, mis ei sõltu muust sissetulekust."
+      },
+      {
+        "title": "Kõrgem tulumaksumäär tasakaalustab kulu",
+        "detail": "Üldine tulumaksumäär tõusis varasemalt 20%-lt 22%-le, et katta riigieelarve kulusid ja kaitseinvesteeringuid."
+      }
+    ],
+    "walletImpacts": [
+      {
+        "bracket": "Madal sissetulek (kuni 1200 €)",
+        "sentiment": "neutral",
+        "estimatedEffect": "0 kuni +10 € / kuus",
+        "explanation": "Rahaline võit on väga väike, sest maksuvaba tulu tõusis 654 € → 700 €, kuid samaaegne tulumaksumäära tõus (20% → 22%) sööb suurema osa võidust ära."
+      },
+      {
+        "bracket": "Keskmine sissetulek (1200–2500 €)",
+        "sentiment": "winner",
+        "estimatedEffect": "+40 kuni +130 € / kuus",
+        "explanation": "Selle muudatuse suurimad võitjad: 1800–2500 € brutopalga juures jäi varem maksuküüru tõttu maksuvaba tulu saamata, nüüd jääb aastas kätte kuni üle 1200 € rohkem."
+      },
+      {
+        "bracket": "Kõrge sissetulek (üle 2500 €)",
+        "sentiment": "winner",
+        "estimatedEffect": "+50 kuni +110 € / kuus",
+        "explanation": "Varem 0 € maksuvaba tulu saanud kõrgepalgalised võidavad 700 € maksuvabastusest, kuigi väga kõrgete palkade juures vähendab 2% kõrgem maksumäär võitu."
+      },
+      {
+        "bracket": "Ettevõtlus- ja kapitalitulu",
+        "sentiment": "loser",
+        "estimatedEffect": "+2% kõrgem maksumäär",
+        "explanation": "Dividendide ja kapitalitulu puhul 700 € palgatulu vabastus ei aita, küll aga suurendab tulumaksumäära tõus maksukulu."
+      }
+    ],
+    "everydayExample": "2100 € brutopalka teeniv töötaja sai varem maksuvaba tulu 0 €. Nüüd on tema 700 € palgast tulumaksuvaba, mis jätab aastas kätte üle 1200 € rohkem raha.",
+    "caveat": "Kui sul on mitu töökohta, saad 700-eurost maksuvaba tulu igakuiselt arvestada endiselt ainult ühe tööandja juures."
+  },
+  {
+    "id": "korteriuhistud-energiatohusus",
+    "year": 2026,
+    "government": "Michali valitsus",
+    "parties": ["Reformierakond", "Eesti 200", "Sotsiaaldemokraadid"],
+    "origin": "el_direktiiv",
+    "originNote": "Euroopa Liidu hoonete energiatõhususe direktiivi (EPBD) ülevõtmine Eesti õigusesse.",
+    "title": "Hoonete energiatõhususe ja renoveerimistoetuste uuendamine",
+    "code": "Eelnõu 512 SE (näidisanalüüs)",
+    "status": "Menetluses",
+    "effectiveDate": "Hinnanguliselt 2027",
+    "category": "Eluase",
+    "sourceUrl": "https://www.riigikogu.ee/tegevus/eelnoud/",
+    "sourceLabel": "Riigikogu eelnõud",
+    "analyzedAt": "2026-12-20",
+    "isSample": true,
+    "oneLineSummary": "EL hoonete energiatõhususe direktiivi ülevõtmine suunab riiki toetama vanemate kortermajade tervikrenoveerimist kõrgemate toetusmääradega väljaspool tõmbekeskusi.",
+    "whyPassed": "Eesmärk on täita EL-i kliimaeesmärke ning vähendada hoonete küttearveid ja energiaraiskamist kogu riigis.",
+    "keyChanges": [
+      {
+        "title": "Fookus kogu elamufondi keskmisel, mitte sundremondil",
+        "detail": "Üksikut korteri- või eramajaomanikku ei saa kohustada maja vägisi renoveerima — eesmärki täidetakse toetuste abil."
+      },
+      {
+        "title": "Suuremad toetused väljaspool tõmbekeskusi",
+        "detail": "Maapiirkondades ja väiksemates linnades pakutakse kõrgemat riiklikku toetusmäära (kuni 50–70%)."
+      }
+    ],
+    "walletImpacts": [
+      {
+        "bracket": "Madal sissetulek (kuni 1200 €)",
+        "sentiment": "neutral",
+        "estimatedEffect": "Küttearve -40%, aga laenumakse lisandub",
+        "explanation": "Lühiajaliselt võib korteriühistu laenumakse arveid tõsta, kuid suurte toetusmäärade korral katab küttekulu langus laenumakse suuresti ära."
+      },
+      {
+        "bracket": "Keskmine sissetulek (1200–2500 €)",
+        "sentiment": "winner",
+        "estimatedEffect": "Kinnisvara väärtus +15–25%",
+        "explanation": "Renoveeritud majas langevad küttearved oluliselt ja riik maksab toetusega kinni 30–70% ehituskulust."
+      },
+      {
+        "bracket": "Kõrge sissetulek (üle 2500 €)",
+        "sentiment": "winner",
+        "estimatedEffect": "Madalamad püsikulud",
+        "explanation": "Soodsamad rohelaenude tingimused ja kõrgem järelturuväärtus."
+      },
+      {
+        "bracket": "Ettevõtlus- ja kapitalitulu",
+        "sentiment": "winner",
+        "estimatedEffect": "Pikaajaline tellimuste kasv",
+        "explanation": "Kohalikud ehitus- ja projekteerimisettevõtted saavad stabiilse tellimuste voo."
+      }
+    ],
+    "everydayExample": "1970. aastate kortermaja renoveerimisel 50% toetusega võib laenumakse olla 80 €, kuid talvine küttearve kukkuda 150 eurolt 70 eurole.",
+    "caveat": "Tegu on menetluses oleva EL direktiivi ülevõtmisega — täpsed toetusmäärad kinnitatakse määrustega."
+  },
+  {
+    "id": "kaibemaks-24-protsenti",
+    "year": 2025,
+    "government": "Michali valitsus",
+    "parties": ["Reformierakond", "Eesti 200", "Sotsiaaldemokraadid"],
+    "origin": "siseriiklik",
+    "originNote": "Eesti valitsuse siseriiklik otsus riigikaitse ja eelarve rahastamiseks (EL nõuab vaid min 15% määra).",
+    "title": "Käibemaksu tõus 24 protsendini",
+    "code": "RT I, 28.12.2024, 3",
+    "status": "Jõustunud",
+    "effectiveDate": "01.07.2025",
+    "category": "Maksud",
+    "sourceUrl": "https://www.riigiteataja.ee/akt/128122024003",
+    "sourceLabel": "Riigi Teataja",
+    "analyzedAt": "2026-12-20",
+    "isSample": true,
+    "oneLineSummary": "Üldine käibemaksumäär tõusis 22%-lt 24%-le, mis tõstab enamiku igapäevaste kaupade ja teenuste lõpphinda keskmiselt 1,64% võrra.",
+    "whyPassed": "Seaduse peamine eesmärk on riigikaitse ja sisejulgeoleku täiendav rahastamine.",
+    "keyChanges": [
+      {
+        "title": "Standardmäär tõusis 22% → 24%",
+        "detail": "Kehtib enamikule toiduainetele, riietele, elektrile, kütusele, side- ja igapäevateenustele."
+      },
+      {
+        "title": "Vähendatud määrad säilisid eranditele",
+        "detail": "Ravimitele, raamatutele ja meditsiiniseadmetele kehtib endiselt 9% määr ning majutusteenustele 13% määr."
+      }
+    ],
+    "walletImpacts": [
+      {
+        "bracket": "Madal sissetulek (kuni 1200 €)",
+        "sentiment": "loser",
+        "estimatedEffect": "-12 kuni -20 € / kuus (suurim % löök)",
+        "explanation": "Madalama sissetulekuga inimesed ja pensionärid kulutavad peaaegu kogu tulu tarbimisele, mistõttu maksavad nad suhteliselt kõige suurema osa tulust käibemaksuks."
+      },
+      {
+        "bracket": "Keskmine sissetulek (1200–2500 €)",
+        "sentiment": "loser",
+        "estimatedEffect": "-20 kuni -35 € / kuus",
+        "explanation": "Igakuine toidu-, kütuse- ja teenustekorv läheb aastas 250–400 € kallimaks."
+      },
+      {
+        "bracket": "Kõrge sissetulek (üle 2500 €)",
+        "sentiment": "loser",
+        "estimatedEffect": "-35 kuni -70 € / kuus (väiksem % löök)",
+        "explanation": "Eurodes makstakse rohkem, kuid kuna suurem osa tulust läheb säästmiseks või investeerimiseks, on suhteline mõju elatustasemele väikseim."
+      },
+      {
+        "bracket": "Ettevõtlus- ja kapitalitulu",
+        "sentiment": "loser",
+        "estimatedEffect": "Vähenev tarbijanõudlus",
+        "explanation": "Jaekaubandus- ja teenindusettevõtted peavad kas tõstma hindu või loovutama osa kasumimarginaalist."
+      }
+    ],
+    "everydayExample": "Kui pere kulutab toidule, kütusele ja teenustele 1200 € kuus, lisab käibemaksutõus igakuistele kuludele umbes 20 € ehk u 240 € aastas.",
+    "caveat": "Käibemaks on regressiivne maks — mida väiksem on inimese sissetulek, seda suurema protsendi tulust ta selle maksuna ära annab."
+  },
+  {
+    "id": "mootorsoidukimaks-2025",
+    "year": 2025,
+    "government": "Kallase III / Michali valitsus",
+    "parties": ["Reformierakond", "Eesti 200", "Sotsiaaldemokraadid"],
+    "origin": "osaliselt_el",
+    "originNote": "Segapäritolu: EL-i kliimaeesmärgid ja Euroopa Komisjoni soovitused soodustavad transpordi maksustamist, kuid automaksu kehtestamise ja valemi otsustas Eesti valitsus ise.",
+    "title": "Mootorsõidukimaks (automaks)",
+    "code": "RT I, 17.08.2024, 1",
+    "status": "Jõustunud",
+    "effectiveDate": "01.01.2025",
+    "category": "Maksud",
+    "sourceUrl": "https://www.riigiteataja.ee/akt/117082024001",
+    "sourceLabel": "Riigi Teataja",
+    "analyzedAt": "2026-12-20",
+    "isSample": true,
+    "oneLineSummary": "Eestis kehtestati kaheosaline automaks: iga-aastane maks kõigile registris olevatele sõidukitele ning ühekordne registreerimistasu esmaregistreerimisel või esimesel omanikuvahetusel.",
+    "whyPassed": "Valitsuse seletuskirja järgi on eesmärk suunata inimesi eelistama väiksema CO2-heitega sõidukeid ning koguda riigieelarvesse püsivat maksutulu.",
+    "keyChanges": [
+      {
+        "title": "Iga-aastane mootorsõidukimaks",
+        "detail": "Koosneb baasosast (50 €), CO2-osast ja massiosast. Vanematel autodel rakendub vanusekordaja, mis vähendab CO2- ja massiosa kuni 90%."
+      },
+      {
+        "title": "Ühekordne registreerimistasu",
+        "detail": "Makstakse esmakordsel registreerimisel Eestis või esimesel omanikuvahetusel pärast seaduse jõustumist."
+      }
+    ],
+    "walletImpacts": [
+      {
+        "bracket": "Madal sissetulek (kuni 1200 €)",
+        "sentiment": "loser",
+        "estimatedEffect": "-50 kuni -120 € / aastas",
+        "explanation": "Kuigi vanema auto aastamaks on eurodes väiksem, moodustab 50–120 € kulu ja kasutatud auto registreerimistasu väiksemast sissetulekust protsentuaalselt kõige valusama osa."
+      },
+      {
+        "bracket": "Keskmine sissetulek (1200–2500 €)",
+        "sentiment": "loser",
+        "estimatedEffect": "-80 kuni -250 € / aastas",
+        "explanation": "Keskmise pereauto aastamaks jääb 80–250 € kanti; suurim löök tekib autot vahetades registreerimistasu tõttu."
+      },
+      {
+        "bracket": "Kõrge sissetulek (üle 2500 €)",
+        "sentiment": "loser",
+        "estimatedEffect": "-200 kuni -800+ € / aastas",
+        "explanation": "Eurodes maksavad kõige rohkem uute ja suuremate autode omanikud, kuid suurema sissetuleku tõttu on suhteline mõju elujärjele väiksem."
+      },
+      {
+        "bracket": "Ettevõtlus- ja kapitalitulu",
+        "sentiment": "loser",
+        "estimatedEffect": "Sõltub autopargist",
+        "explanation": "Kaubikute ja firmaautode püsikulud suurenesid igal aastal."
+      }
+    ],
+    "everydayExample": "12 aastat vana pereauto aastamaks jääb sageli 60–120 € vahele, kuid 3 aastat vana linnamaasturi ostul võib registreerimistasu lisada üle 1000 €.",
+    "caveat": "Kui auto seisab kasutult, kuid on registris arvel, tuleb maksu siiski maksta."
+  },
+  {
+    "id": "kergliikurid-liiklusseadus",
+    "year": 2024,
+    "government": "Kallase III valitsus",
+    "parties": ["Reformierakond", "Eesti 200", "Sotsiaaldemokraadid"],
+    "origin": "siseriiklik",
+    "originNote": "Eesti siseriiklik liiklusseaduse muudatus vastusena kohalikule õnnetuste statistikale.",
+    "title": "Elektritõukerataste ja kergliikurite rangemad liiklusreeglid",
+    "code": "RT I, 22.05.2024, 2",
+    "status": "Jõustunud",
+    "effectiveDate": "01.06.2024",
+    "category": "Liiklus",
+    "sourceUrl": "https://www.riigiteataja.ee/akt/122052024002",
+    "sourceLabel": "Riigi Teataja",
+    "analyzedAt": "2026-12-20",
+    "isSample": true,
+    "oneLineSummary": "Kergliikuritega sõitjatele kehtestati selge joobepiir (0,5 promilli), 1,5 m parkimisnõue kõnniteel ning omavalitsustele õigus piirata renditõukerataste kiirust.",
+    "whyPassed": "Politsei ja haiglate statistika näitas elektritõukeratastega seotud raskete vigastuste kiiret kasvu.",
+    "keyChanges": [
+      {
+        "title": "Kindel joobepiir (0,5 promilli)",
+        "detail": "Piirmäära ületamisel saab politsei määrata rahatrahvi."
+      },
+      {
+        "title": "1,5 meetri vaba ruumi nõue parkimisel",
+        "detail": "Kõnniteele pargitud tõukeratas peab jätma jalakäijatele ja lapsevankritele vähemalt 1,5 meetrit vaba ruumi."
+      }
+    ],
+    "walletImpacts": [
+      {
+        "bracket": "Madal sissetulek (kuni 1200 €)",
+        "sentiment": "neutral",
+        "estimatedEffect": "0 € (trahvirisk rikkumisel)",
+        "explanation": "Reegleid järgivatele inimestele kulusid ei lisandu. Fikseeritud rahatrahvid mõjutavad rikkumise korral kõige enam väiksema sissetulekuga sõitjaid."
+      },
+      {
+        "bracket": "Keskmine sissetulek (1200–2500 €)",
+        "sentiment": "neutral",
+        "estimatedEffect": "0 €",
+        "explanation": "Otsene mõju rahakotile puudub; kaudne võit tuleb ohutumatest kõnniteedest."
+      },
+      {
+        "bracket": "Kõrge sissetulek (üle 2500 €)",
+        "sentiment": "neutral",
+        "estimatedEffect": "0 €",
+        "explanation": "Otsest mõju rahakotile ei avalda."
+      },
+      {
+        "bracket": "Ettevõtlus- ja kapitalitulu",
+        "sentiment": "neutral",
+        "estimatedEffect": "Väike halduskulu rendifirmadele",
+        "explanation": "Rendifirmad peavad rakendama linnade kiirus- ja parkimistsoone."
+      }
+    ],
+    "everydayExample": "Kitsale kõnniteele risti pargitud tõukeratas võib tuua nii korrakaitse trahvi kui ka rendifirma leppetrahvi.",
+    "caveat": "Alla 16-aastastel on kergliikuriga sõites kiiver endiselt kohustuslik."
+  },
+  {
+    "id": "uhekordne-plast-pakendiseadus-2023",
+    "year": 2023,
+    "government": "Kallase II valitsus",
+    "parties": ["Reformierakond", "Isamaa", "Sotsiaaldemokraadid"],
+    "origin": "el_direktiiv",
+    "originNote": "Euroopa Liidu ühekordse plasti direktiivi (EL 2019/904) kohustuslik ülevõtmine Eesti pakendiseadusesse.",
+    "title": "Ühekordsete plastpakendite piirangud ja korduskasutusnõuded",
+    "code": "RT I, 14.03.2023, 1",
+    "status": "Jõustunud",
+    "effectiveDate": "01.05.2023",
+    "category": "Keskkond",
+    "sourceUrl": "https://www.riigiteataja.ee/akt/114032023001",
+    "sourceLabel": "Riigi Teataja",
+    "analyzedAt": "2026-12-20",
+    "isSample": true,
+    "oneLineSummary": "Keelati mitmed ühekordsed plasttooted, avalikel üritustel muutusid kohustuslikuks korduskasutatavad nõud ning tootjatele pandi plastpakendite koristus- ja käitluskulude katmise kohustus.",
+    "whyPassed": "EL-i ülene eesmärk vähendada mere- ja loodusprügi ning sundida tootjaid maksma kinni ühekordsete plastpakendite keskkonnakahju.",
+    "keyChanges": [
+      {
+        "title": "Korduskasutatavad nõud avalikel üritustel",
+        "detail": "Alates 2024. aastast tuleb kõigil avalikel üritustel pakkuda toitu ja jooki korduskasutatavates nõudes (sageli 1–3 € panditasuga)."
+      },
+      {
+        "title": "Kinnitatud korgid ja tootjavastutuse tasud",
+        "detail": "Joogipudelite korgid peavad jääma pudeli külge ning tootjad maksavad täiendavaid pakendikäitluse tasusid."
+      }
+    ],
+    "walletImpacts": [
+      {
+        "bracket": "Madal sissetulek (kuni 1200 €)",
+        "sentiment": "loser",
+        "estimatedEffect": "Väike kaudne hinnatõus (kaasaost, üritused)",
+        "explanation": "Kaasaostetava toidu pakenditasud (0,20–0,50 €) ja kallimad alternatiivpakendid tõstavad igapäevaseid hindu veidi."
+      },
+      {
+        "bracket": "Keskmine sissetulek (1200–2500 €)",
+        "sentiment": "loser",
+        "estimatedEffect": "Väike lisakulu kaasaostul",
+        "explanation": "Toidukullerite ja kohvikute pakenditasud ning ürituste pandisüsteemid lisavad väikeseid kulusid."
+      },
+      {
+        "bracket": "Kõrge sissetulek (üle 2500 €)",
+        "sentiment": "neutral",
+        "estimatedEffect": "Tühine mõju rahakotile",
+        "explanation": "Pakenditasud moodustavad suuremast sissetulekust kaduvväikese osa."
+      },
+      {
+        "bracket": "Ettevõtlus- ja kapitalitulu",
+        "sentiment": "loser",
+        "estimatedEffect": "Uued pakendi- ja halduskulud",
+        "explanation": "Toitlustus-, ürituskorraldus- ja toidutööstusettevõtetele lisandusid uued pakendinõuded, aruandlus ja korduskasutusnõude rendikulud."
+      }
+    ],
+    "everydayExample": "Kontserdil või laadal ostes maksad topsi eest 2 € panditasu (mille saab tagastades tagasi) ning toidukarbi eest lisandub sageli 0,30–0,50 €.",
+    "caveat": "Kui Eesti poleks direktiivi üle võtnud, oleks Euroopa Komisjon algatanud rikkumismenetluse ja määranud riigile trahvi."
+  },
+  {
+    "id": "pensionisammas-vabatahtlik-2021",
+    "year": 2021,
+    "government": "Ratase II valitsus",
+    "parties": ["Keskerakond", "EKRE", "Isamaa"],
+    "origin": "siseriiklik",
+    "originNote": "Eesti valitsuskoalitsiooni siseriiklik poliitiline reform (EL-i direktiiviga sidumata).",
+    "title": "II pensionisamba vabatahtlikuks muutmine (pensionireform)",
+    "code": "RT I, 27.10.2020, 1",
+    "status": "Jõustunud",
+    "effectiveDate": "01.01.2021",
+    "category": "Pere ja sotsiaal",
+    "sourceUrl": "https://www.riigiteataja.ee/akt/127102020001",
+    "sourceLabel": "Riigi Teataja",
+    "analyzedAt": "2026-12-20",
+    "isSample": true,
+    "oneLineSummary": "Kogumispensioni II sammas muudeti vabatahtlikuks — inimesed said õiguse lõpetada sissemaksed, võtta kogutud raha enne pensioniiga välja (makstes 20% tulumaksu) või investeerida ise.",
+    "whyPassed": "Seletuskirja järgi oli eesmärk anda inimestele suurem vabadus ja vastutus oma säästude üle ning elavdada konkurentsi pensionifondide turul.",
+    "keyChanges": [
+      {
+        "title": "Õigus raha välja võtta enne pensioniiga",
+        "detail": "Kogutud summa väljavõtmisel enne pensioniiga peetakse kinni 20% tulumaksu ning uuesti saab sambaga liituda 10 aasta pärast."
+      },
+      {
+        "title": "Pensioni investeerimiskonto (PIK)",
+        "detail": "Teadlikumad kogujad said võimaluse suunata oma II samba raha ise börsile ja indeksfondidesse."
+      }
+    ],
+    "walletImpacts": [
+      {
+        "bracket": "Madal sissetulek (kuni 1200 €)",
+        "sentiment": "neutral",
+        "estimatedEffect": "Lühiajaline raha kätte, kuid väiksem tulevikupension",
+        "explanation": "Paljud väiksema sissetulekuga inimesed said tasuda kiirlaene või katta hädavajalikke kulusid, kuid 20% tulumaks ja 4% riigipoolse panuse kadumine vähendavad nende tulevast pensioni."
+      },
+      {
+        "bracket": "Keskmine sissetulek (1200–2500 €)",
+        "sentiment": "neutral",
+        "estimatedEffect": "Sõltub valikust (+2% palgale või väiksem pension)",
+        "explanation": "Sambast lahkujatel jäi iga kuu 2% palgast rohkem kätte, kuid kadus riigi lisatud 4% sotsiaalmaksust. Koguma jääjad võitsid madalamatest fonditasudest."
+      },
+      {
+        "bracket": "Kõrge sissetulek (üle 2500 €)",
+        "sentiment": "winner",
+        "estimatedEffect": "Uus investeerimisvabadus (PIK)",
+        "explanation": "Kõrgema finantskirjaoskuse ja sissetulekuga inimesed said võimaluse investeerida oma II samba raha ise madalate kuludega indeksfondidesse."
+      },
+      {
+        "bracket": "Ettevõtlus- ja kapitalitulu",
+        "sentiment": "winner",
+        "estimatedEffect": "Ajutine tarbimisbuum (üle 1 mld €)",
+        "explanation": "Jaekaubandus, kinnisvaraturg ja ehitussektor said 2021.–2022. aastal suure ühekordse rahavoo väljavõetud pensionisäästudest."
+      }
+    ],
+    "everydayExample": "10 000 € kogunud inimene sai sambast lahkudes kätte 8000 € (2000 € läks tulumaksuks), kuid kaotas järgmiseks 10 aastaks riigi 4% igakuise lisapanuse.",
+    "caveat": "Mõju rahakotile sõltub tugevalt sellest, kas väljavõetud raha kulutati ära või investeeriti tootlikumalt."
+  },
+  {
+    "id": "maksukuur-500-2018",
+    "year": 2018,
+    "government": "Ratase I valitsus",
+    "parties": ["Keskerakond", "Sotsiaaldemokraadid", "IRL (Isamaa)"],
+    "origin": "siseriiklik",
+    "originNote": "Eesti valitsuskoalitsiooni siseriiklik tulumaksureform.",
+    "title": "500-eurone astmeliselt vähenev maksuvaba tulu („maksuküür“)",
+    "code": "RT I, 24.12.2016, 1",
+    "status": "Jõustunud",
+    "effectiveDate": "01.01.2018",
+    "category": "Maksud",
+    "sourceUrl": "https://www.riigiteataja.ee/akt/124122016001",
+    "sourceLabel": "Riigi Teataja",
+    "analyzedAt": "2026-12-20",
+    "isSample": true,
+    "oneLineSummary": "Maksuvaba tulu tõsteti hüppeliselt 180 eurolt 500 euroni kuus kõigile kuni 1200 € teenijatele, kuid üle 1200 € palkade puhul hakkas see järsult vähenema kuni nullini (2100 € juures).",
+    "whyPassed": "Valitsuse eesmärk oli parandada madalat ja keskmist palka teenivate inimeste toimetulekut ning vähendada palgavaesust.",
+    "keyChanges": [
+      {
+        "title": "Maksuvaba tulu tõus 180 € → 500 €",
+        "detail": "Kuni 1200 € brutopalka teenivad inimesed võitsid igas kuus kuni 64 € puhtalt kätte."
+      },
+      {
+        "title": "Vähenemine vahemikus 1200–2100 €",
+        "detail": "Iga üle 1200 € teenitud euro vähendas maksuvaba tulu, tekitades selles vahemikus kõrgema tegeliku maksumäära (~31%)."
+      }
+    ],
+    "walletImpacts": [
+      {
+        "bracket": "Madal sissetulek (kuni 1200 €)",
+        "sentiment": "winner",
+        "estimatedEffect": "+50 kuni +64 € / kuus",
+        "explanation": "Selle reformi suurimad võitjad — madalama palga teenijate igakuine netosissetulek kasvas korraga märgatavalt."
+      },
+      {
+        "bracket": "Keskmine sissetulek (1200–2500 €)",
+        "sentiment": "neutral",
+        "estimatedEffect": "+64 € kuni -36 € / kuus",
+        "explanation": "Kuni ~1776 € palgani oldi võitjad, kuid 1800–2500 € palga juures kadus maksuvaba tulu ja palgatõusust jäi kätte vähem raha."
+      },
+      {
+        "bracket": "Kõrge sissetulek (üle 2500 €)",
+        "sentiment": "loser",
+        "estimatedEffect": "-36 € / kuus",
+        "explanation": "Kaotasid senise 180-eurose maksuvaba tulu (aastas u 432 € rohkem tulumaksu)."
+      },
+      {
+        "bracket": "Ettevõtlus- ja kapitalitulu",
+        "sentiment": "neutral",
+        "estimatedEffect": "Kaudne mõju (sisetarbimine kasvas)",
+        "explanation": "Aastatulu arvestusse läksid ka dividendid, mis võis ootamatult vähendada ettevõtja maksuvaba tulu."
+      }
+    ],
+    "everydayExample": "1000 € brutopalka teeniv töötaja sai alates 2018. aastast iga kuu 64 € rohkem kätte, samas kui 2200 € teeniv spetsialist maksis 36 € rohkem tulumaksu.",
+    "caveat": "Kuna piire (1200 € ja 2100 €) ei indekseeritud inflatsiooniga, nihkus aastate jooksul ka keskmine palk maksuküüru sisse."
+  },
+  {
+    "id": "korgharidusreform-2013",
+    "year": 2013,
+    "government": "Ansipi III valitsus",
+    "parties": ["Reformierakond", "IRL (Isamaa)"],
+    "origin": "siseriiklik",
+    "originNote": "Eesti siseriiklik hariduspoliitiline reform.",
+    "title": "Tasuta eestikeelne kõrgharidus (kõrgharidusreform)",
+    "code": "RT I, 01.06.2012, 1",
+    "status": "Jõustunud",
+    "effectiveDate": "01.09.2013",
+    "category": "Haridus",
+    "sourceUrl": "https://www.riigiteataja.ee/akt/101062012001",
+    "sourceLabel": "Riigi Teataja",
+    "analyzedAt": "2026-12-20",
+    "isSample": true,
+    "oneLineSummary": "Eestikeelsetel õppekavadel täiskoormusega õppivatele tudengitele kaotati õppemaks ning loodi vajaduspõhine õppetoetus väiksema sissetulekuga perede lastele.",
+    "whyPassed": "Eesmärk oli tagada võrdne ligipääs kõrgharidusele sõltumata perekonna rahalisest seisust ning vähendada tasulise õppe osakaalu.",
+    "keyChanges": [
+      {
+        "title": "Tasuta eestikeelne täiskoormusega õpe",
+        "detail": "Tudeng ei maksa õppemaksu, kui täidab ettenähtud õppekava mahu (30 EAP semestris)."
+      },
+      {
+        "title": "Vajaduspõhine õppetoetus",
+        "detail": "Loodi igakuine rahaline toetus (75–220 €) tudengitele, kelle leibkonna sissetulek jääb alla kindla piiri."
+      }
+    ],
+    "walletImpacts": [
+      {
+        "bracket": "Madal sissetulek (kuni 1200 €)",
+        "sentiment": "winner",
+        "estimatedEffect": "+1500 kuni +3000 € / aastas kokkuhoidu",
+        "explanation": "Väiksema sissetulekuga perede noortel tekkis reaalne võimalus õppida ülikoolis ilma õppemaksuta, lisaks said nad vajaduspõhist toetust."
+      },
+      {
+        "bracket": "Keskmine sissetulek (1200–2500 €)",
+        "sentiment": "winner",
+        "estimatedEffect": "+1500 kuni +2500 € / aastas kokkuhoidu",
+        "explanation": "Keskmise palgaga pered säästsid tuhandeid eurosid õppemaksult."
+      },
+      {
+        "bracket": "Kõrge sissetulek (üle 2500 €)",
+        "sentiment": "winner",
+        "estimatedEffect": "+1500 kuni +2500 € / aastas kokkuhoidu",
+        "explanation": "Tasuta kõrgharidus laienes ka jõukamate perede lastele sõltumata vanemate sissetulekust."
+      },
+      {
+        "bracket": "Ettevõtlus- ja kapitalitulu",
+        "sentiment": "neutral",
+        "estimatedEffect": "Kaudne kasu haritud tööjõust",
+        "explanation": "Otsene rahaline mõju ettevõtetele puudus; pikaajaliselt suurendas see haritud spetsialistide kättesaadavust."
+      }
+    ],
+    "everydayExample": "Enne 2013. aastat maksis õppimine tasulisel kohal sageli 2000–3000 € aastas; reformiga kadus see kulu täiskoormusega õppijatel.",
+    "caveat": "Kui tudeng ei täida semestris ettenähtud ainepunktide mahtu, saab ülikool nõuda puuduvate ainepunktide eest hüvitist."
+  },
+  {
+    "id": "kaibemaks-20-2009",
+    "year": 2009,
+    "government": "Ansipi II valitsus",
+    "parties": ["Reformierakond", "IRL (Isamaa)"],
+    "origin": "osaliselt_el",
+    "originNote": "Segapäritolu: otsuse tegi Eesti valitsus ise, kuid peamine ajend oli täita EL-i euroala (Maastrichti) eelarvedefitsiidi kriteerium.",
+    "title": "Käibemaksu tõus 18%-lt 20%-le majanduskriisi ajal",
+    "code": "RT I 2009, 35, 232",
+    "status": "Jõustunud",
+    "effectiveDate": "01.07.2009",
+    "category": "Maksud",
+    "sourceUrl": "https://www.riigiteataja.ee/akt/13198744",
+    "sourceLabel": "Riigi Teataja",
+    "analyzedAt": "2026-12-20",
+    "isSample": true,
+    "oneLineSummary": "Ülemaailmse majanduskriisi haripunktis tõsteti Eesti üldist käibemaksumäära 18%-lt 20%-le, et hoida riigieelarve defitsiit euroga liitumise piirides.",
+    "whyPassed": "Riigi maksulaekumised kukkusid 2009. aastal järsult ning valitsuse eesmärk oli täita Maastrichti kriteeriumid euro kasutuselevõtuks 2011. aastal.",
+    "keyChanges": [
+      {
+        "title": "Käibemaksumäär tõusis 18% → 20%",
+        "detail": "Tõstis kõigi standardmääraga kaupade ja teenuste hinda ligikaudu 1,7%."
+      },
+      {
+        "title": "Vähendatud määr tõusis 5% → 9%",
+        "detail": "Juba 2009. aasta alguses tõsteti ka raamatute, ravimite ja majutuse soodusmäära."
+      }
+    ],
+    "walletImpacts": [
+      {
+        "bracket": "Madal sissetulek (kuni 1200 €)",
+        "sentiment": "loser",
+        "estimatedEffect": "Kõige suurem % löök kriisi ajal",
+        "explanation": "Kriisiaegne hindade tõus koos tööpuuduse ja palgakärbetega lõi kõige valusamalt väiksema sissetulekuga leibkondi."
+      },
+      {
+        "bracket": "Keskmine sissetulek (1200–2500 €)",
+        "sentiment": "loser",
+        "estimatedEffect": "Ostujõu langus ~1,7%",
+        "explanation": "Igakuine tarbimiskorv kallines ajal, mil palgad seisid või langesid."
+      },
+      {
+        "bracket": "Kõrge sissetulek (üle 2500 €)",
+        "sentiment": "loser",
+        "estimatedEffect": "Väiksem suhteline mõju",
+        "explanation": "Ostujõud vähenes tarbimise osas, kuid eurole üleminek vähendas valuutariski."
+      },
+      {
+        "bracket": "Ettevõtlus- ja kapitalitulu",
+        "sentiment": "loser",
+        "estimatedEffect": "Järsk kulu ja nõudluse langus",
+        "explanation": "Lühike etteteatamisaeg tekitas ettevõtetele ümberkorralduskulu ja vähendas sisetarbimist."
+      }
+    ],
+    "everydayExample": "1000 krooni maksnud toidukorv kallines käibemaksutõusuga ligikaudu 17 krooni võrra ajal, mil paljudel palka kärbiti.",
+    "caveat": "Algselt ajutiseks peetud 20% määr jäi kehtima 14,5 aastaks."
+  },
+  {
+    "id": "vanemahuvitis-2004",
+    "year": 2004,
+    "government": "Partsi valitsus",
+    "parties": ["Res Publica", "Reformierakond", "Rahvaliit"],
+    "origin": "siseriiklik",
+    "originNote": "Eesti siseriiklik perepoliitiline algatus sündimuse toetamiseks.",
+    "title": "Vanemahüvitise (emapalga) kehtestamine",
+    "code": "RT I 2003, 82, 549",
+    "status": "Jõustunud",
+    "effectiveDate": "01.01.2004",
+    "category": "Pere ja sotsiaal",
+    "sourceUrl": "https://www.riigiteataja.ee/akt/689056",
+    "sourceLabel": "Riigi Teataja",
+    "analyzedAt": "2026-12-20",
+    "isSample": true,
+    "oneLineSummary": "Eestis loodi palgapõhine vanemahüvitis, mis säilitas lapsega koju jäävale vanemale 100% tema varasemast keskmisest palgast.",
+    "whyPassed": "Eesmärk oli peatada sündimuse järsk langus ja eemaldada hirm, et lapse sünd tähendab perele kohest sissetuleku kukkumist.",
+    "keyChanges": [
+      {
+        "title": "100% varasemast palgast lapsega kodus olles",
+        "detail": "Hüvitist maksti alguses 11 kuud (hiljem pikendati 18 kuuni) vanema eelneva kalendriaasta sotsiaalmaksuga maksustatud tulu alusel."
+      },
+      {
+        "title": "Miinimummäär mittetöötanud vanematele",
+        "detail": "Ka enne lapse sündi mittetöötanud vanematele tagati igakuine baashüvitis."
+      }
+    ],
+    "walletImpacts": [
+      {
+        "bracket": "Madal sissetulek (kuni 1200 €)",
+        "sentiment": "winner",
+        "estimatedEffect": "Stabiilne baassissetulek",
+        "explanation": "Madala palgaga noored pered said kindla igakuise hüvitise, kuigi rahaline summa oli kordades väiksem kui kõrgepalgalistel."
+      },
+      {
+        "bracket": "Keskmine sissetulek (1200–2500 €)",
+        "sentiment": "winner",
+        "estimatedEffect": "100% palga säilimine",
+        "explanation": "Keskmist palka teenivate perede jaoks kadus lapse sünniga kaasnenud järsk rahaline kukkumine."
+      },
+      {
+        "bracket": "Kõrge sissetulek (üle 2500 €)",
+        "sentiment": "winner",
+        "estimatedEffect": "Kuni 3× keskmine palk kuus",
+        "explanation": "Kuna hüvitis oli seotud varasema palgaga, said kõrgepalgalised vanemad eurodes kõige suurema igakuise toetuse."
+      },
+      {
+        "bracket": "Ettevõtlus- ja kapitalitulu",
+        "sentiment": "neutral",
+        "estimatedEffect": "Sõltub sotsiaalmaksustatud palgast",
+        "explanation": "Dividenditulu vanemahüvitise arvestusse ei läinud."
+      }
+    ],
+    "everydayExample": "Keskmist palka teeniv ema või isa sai lapsega kodus olles edasi sisuliselt sama igakuise sissetuleku.",
+    "caveat": "Palgapõhine mudel toetas rahaliselt kõige rohkem enne sünnitust kõrget palka teeninud vanemaid."
+  },
+  {
+    "id": "ettevotete-tulumaks-2000",
+    "year": 2000,
+    "government": "Laari II valitsus",
+    "parties": ["Isamaa", "Reformierakond", "Mõõdukad (SDE)"],
+    "origin": "siseriiklik",
+    "originNote": "Eesti siseriiklik maksureform enne Euroopa Liiduga liitumist.",
+    "title": "Ettevõtete jaotamata kasumi tulumaksuvabastus (0% reinvesteeritud kasumile)",
+    "code": "RT I 1999, 101, 903",
+    "status": "Jõustunud",
+    "effectiveDate": "01.01.2000",
+    "category": "Ettevõtlus",
+    "sourceUrl": "https://www.riigiteataja.ee/akt/78087",
+    "sourceLabel": "Riigi Teataja",
+    "analyzedAt": "2026-12-20",
+    "isSample": true,
+    "oneLineSummary": "Eesti kaotas klassikalise ettevõtte tulumaksu: ettevõttes hoitav ja reinvesteeritav kasum muutus tulumaksuvabaks ning maks tekib alles kasumi väljavõtmisel.",
+    "whyPassed": "Eesmärk oli meelitada Eestisse välisinvesteeringuid, soodustada ettevõtete kasvamist ja muuta maksusüsteem maailmas unikaalselt lihtsaks.",
+    "keyChanges": [
+      {
+        "title": "0% tulumaks ettevõttesse jäetud kasumile",
+        "detail": "Ettevõtted said kogu teenitud kasumi suunata tagasi arengusse ilma iga-aastase kasumimaksuta."
+      },
+      {
+        "title": "Maksustamine nihkus kasumi jaotamise hetkele",
+        "detail": "Tulumaksu tasub ettevõte siis, kui omanikud maksavad endale dividende."
+      }
+    ],
+    "walletImpacts": [
+      {
+        "bracket": "Madal sissetulek (kuni 1200 €)",
+        "sentiment": "neutral",
+        "estimatedEffect": "Kaudne mõju (uued töökohad)",
+        "explanation": "Otsest palgalisa ei toonud, kuid kiirem majanduskasv lõi järgnevatel aastatel uusi töökohti."
+      },
+      {
+        "bracket": "Keskmine sissetulek (1200–2500 €)",
+        "sentiment": "neutral",
+        "estimatedEffect": "Kaudne mõju (majanduskasv)",
+        "explanation": "Palgatöötajate otsene maksukoormus ei muutunud."
+      },
+      {
+        "bracket": "Kõrge sissetulek (üle 2500 €)",
+        "sentiment": "winner",
+        "estimatedEffect": "Soodsam vara kasvatamine OÜ kaudu",
+        "explanation": "Spetsialistid ja investorid said kasvatada kapitali ettevõtte sees ilma iga-aastase maksuta."
+      },
+      {
+        "bracket": "Ettevõtlus- ja kapitalitulu",
+        "sentiment": "winner",
+        "estimatedEffect": "Suurim otsene võit (0% reinvesteeritud kasumilt)",
+        "explanation": "Ettevõtete omanikud ja investorid olid reformi selged peamised võitjad."
+      }
+    ],
+    "everydayExample": "Väikeettevõte, mis teenis 50 000 € kasumit ja ostis selle eest uue tööpingi, ei pidanud sellelt enam 26% ettevõtte tulumaksu maksma.",
+    "caveat": "Süsteem tekitas pikaajalise arutelu nn „OÜ-tamise“ üle."
+  },
+  {
+    "id": "uhetaoline-tulumaks-1994",
+    "year": 1994,
+    "government": "Laari I valitsus",
+    "parties": ["Isamaa", "ERSP", "Mõõdukad (SDE)"],
+    "origin": "siseriiklik",
+    "originNote": "Taasiseseisvunud Eesti siseriiklik majandusreform (10 aastat enne EL-iga liitumist).",
+    "title": "Ühetaolise tulumaksu (26%) kehtestamine",
+    "code": "RT I 1993, 79, 1184",
+    "status": "Jõustunud",
+    "effectiveDate": "01.01.1994",
+    "category": "Maksud",
+    "sourceUrl": "https://www.riigiteataja.ee/akt/28576",
+    "sourceLabel": "Riigi Teataja",
+    "analyzedAt": "2026-12-20",
+    "isSample": true,
+    "oneLineSummary": "Eesti loobus senisest kolmeastmelisest tulumaksust (16%–33%) ja kehtestas kõigile ühetaolise 26% tulumaksumäära.",
+    "whyPassed": "Taasiseseisvunud Eesti soovis luua lihtsa, korruptsioonikindla ja ettevõtlust soosiva maksusüsteemi, mis vähendaks ümbrikupalku.",
+    "keyChanges": [
+      {
+        "title": "Astmelise tulumaksu kaotamine",
+        "detail": "Senised 16%, 24% ja 33% astmed asendati ühe kindla 26% määraga."
+      },
+      {
+        "title": "Lihtne tulude deklareerimine",
+        "detail": "Vähenes halduskoormus ja varjatud sissetulekute motivatsioon."
+      }
+    ],
+    "walletImpacts": [
+      {
+        "bracket": "Madal sissetulek (kuni 1200 €)",
+        "sentiment": "loser",
+        "estimatedEffect": "Kõrgem maksumäär (16% → 26%)",
+        "explanation": "Madalama sissetulekuga töötajate jaoks tõusis tulumaksumäär varasemalt 16% astmelt 26%-le."
+      },
+      {
+        "bracket": "Keskmine sissetulek (1200–2500 €)",
+        "sentiment": "neutral",
+        "estimatedEffect": "Sarnane varasemaga (~24% → 26%)",
+        "explanation": "Keskmise palga teenijate maksukoormus püsis varasemaga üsna samal tasemel."
+      },
+      {
+        "bracket": "Kõrge sissetulek (üle 2500 €)",
+        "sentiment": "winner",
+        "estimatedEffect": "Madalam maksumäär (33% → 26%)",
+        "explanation": "Kõrgepalgaliste maksukoormus langes märgatavalt, kuna 33% ülemine aste kaotati."
+      },
+      {
+        "bracket": "Ettevõtlus- ja kapitalitulu",
+        "sentiment": "winner",
+        "estimatedEffect": "Lihtsam ja madalam maks (35% → 26%)",
+        "explanation": "Ettevõtete tulumaks langes 35%-lt 26%-le, andes eraettevõtlusele tugeva hoo."
+      }
+    ],
+    "everydayExample": "Kõrgepalgaline spetsialist maksis varasema 33% asemel 26% tulumaksu, samas kui väikese palga teenija maksumäär üle maksuvaba miinimumi tõusis 16%-lt 26%-le.",
+    "caveat": "Eesti ühetaoline tulumaks sai hiljem eeskujuks paljudele Kesk- ja Ida-Euroopa riikidele."
+  },
+  {
+    "id": "elektri-universaalteenus-2022",
+    "year": 2022,
+    "government": "Kallase II valitsus",
+    "parties": ["Reformierakond", "Isamaa", "Sotsiaaldemokraadid"],
+    "origin": "siseriiklik",
+    "originNote": "Eesti siseriiklik kriisimeede 2022. aasta energiakriisi leevendamiseks (EL-i ajutise kriisiraamistiku piires).",
+    "title": "Elektri universaalteenus ja energiakulude hüvitamine",
+    "code": "RT I, 23.09.2022, 1",
+    "status": "Jõustunud",
+    "effectiveDate": "01.10.2022",
+    "category": "Eluase",
+    "sourceUrl": "https://www.riigiteataja.ee/akt/123092022001",
+    "sourceLabel": "Riigi Teataja",
+    "analyzedAt": "2026-12-20",
+    "isSample": true,
+    "oneLineSummary": "Energiakriisi tipus loodi kodutarbijatele ja mikroettevõtetele riiklikult reguleeritud elektri universaalteenus ning automaatsed hüvitised elektri-, gaasi- ja kaugküttearvetele.",
+    "whyPassed": "2022. aastal mitmekordistunud elektri- ja gaasihinnad ähvardasid tekitada ulatuslikke makseraskusi kodudes ja ettevõtetes enne talvehooaega.",
+    "keyChanges": [
+      {
+        "title": "Reguleeritud elektrihind (universaalteenus)",
+        "detail": "Kodutarbijad said üle minna Konkurentsiameti kooskõlastatud tootmishinnal põhinevale paketile ilma leppetrahvita."
+      },
+      {
+        "title": "Automaatne hüvitis arvetel",
+        "detail": "Riik kompenseeris kütteperioodil osa elektri-, gaasi- ja kaugküttekulust otse arvetelt, ilma et inimene pidanuks taotlust esitama."
+      }
+    ],
+    "walletImpacts": [
+      {
+        "bracket": "Madal sissetulek (kuni 1200 €)",
+        "sentiment": "winner",
+        "estimatedEffect": "+40 kuni +120 € / kuus talvel",
+        "explanation": "Automaatne arvete kompensatsioon kaitses väiksema sissetulekuga kodusid ja pensionäre järskude talviste kütte- ja elektriarvete eest."
+      },
+      {
+        "bracket": "Keskmine sissetulek (1200–2500 €)",
+        "sentiment": "winner",
+        "estimatedEffect": "+50 kuni +150 € / kuus talvel",
+        "explanation": "Eriti suur leevendus elektriküttega ja gaasiküttega peredele kriisitalvel."
+      },
+      {
+        "bracket": "Kõrge sissetulek (üle 2500 €)",
+        "sentiment": "winner",
+        "estimatedEffect": "+60 kuni +200+ € / kuus talvel",
+        "explanation": "Kuna toetus oli universaalne (mitte sissetulekupõhine), said suuremate eramajade omanikud eurodes sageli suurima hüvitise."
+      },
+      {
+        "bracket": "Ettevõtlus- ja kapitalitulu",
+        "sentiment": "neutral",
+        "estimatedEffect": "Leevendus mikroettevõtetele",
+        "explanation": "Mikro- ja väikeettevõtted said universaalteenuse õiguse hiljem juurde, kuid suuremad tööstusettevõtted jäid suures osas turuhindade kanda."
+      }
+    ],
+    "everydayExample": "Talvise 250-eurose elektriarve puhul võttis riiklik hüvitis ja universaalteenus arvest automaatselt maha 60–90 €.",
+    "caveat": "Kui börsielektri hind 2023. aastal langes, muutus universaalteenus börsipaketist kallimaks ning meede lõpetati 2024. aastal."
+  },
+  {
+    "id": "eurole-uleminek-2011",
+    "year": 2011,
+    "government": "Ansipi II valitsus",
+    "parties": ["Reformierakond", "IRL (Isamaa)"],
+    "origin": "osaliselt_el",
+    "originNote": "Segapäritolu: Euroopa Liiduga liitumislepingu ja euroala kriteeriumide täitmine Eesti valitsuse strateegilisel otsusel.",
+    "title": "Euro kasutuselevõtmine (Eesti kroonilt eurole üleminek)",
+    "code": "RT I 2010, 22, 108",
+    "status": "Jõustunud",
+    "effectiveDate": "01.01.2011",
+    "category": "Maksud",
+    "sourceUrl": "https://www.riigiteataja.ee/akt/13314859",
+    "sourceLabel": "Riigi Teataja",
+    "analyzedAt": "2026-12-20",
+    "isSample": true,
+    "oneLineSummary": "Eesti võttis Eesti krooni asemel ametliku maksevahendina kasutusele euro kursiga 15,6466 krooni ühe euro eest.",
+    "whyPassed": "Eesmärk oli kaotada krooni devalveerimisrisk, alandada laenuintresse, lihtsustada eksporti ja tuua Eestisse rohkem välisinvesteeringuid.",
+    "keyChanges": [
+      {
+        "title": "Fikseeritud üleminekukurss 1 € = 15,6466 EEK",
+        "detail": "Kõik pangakontod, palgad, pensionid ja laenud konverteeriti automaatselt ja tasuta eurodeks."
+      },
+      {
+        "title": "Valuutavahetuskulude kadumine euroalas",
+        "detail": "Kadusid krooni-euro vahetustasud nii eksportijatele, reisijatele kui ka kodulaenuvõtjatele."
+      }
+    ],
+    "walletImpacts": [
+      {
+        "bracket": "Madal sissetulek (kuni 1200 €)",
+        "sentiment": "neutral",
+        "estimatedEffect": "Väike ümardamise hinnatõus igapäevakaupadel",
+        "explanation": "Statistikaameti järgi oli otsene euro mõju inflatsioonile väike (~0,3%), kuid igapäevaste teenuste ja toidu hindade ümardamine ülespoole oli väiksema sissetulekuga inimestele kõige märgatavam."
+      },
+      {
+        "bracket": "Keskmine sissetulek (1200–2500 €)",
+        "sentiment": "winner",
+        "estimatedEffect": "Madalamad kodulaenuintressid",
+        "explanation": "Laenuintressid ja valuutarisk langesid, mis tõi järgneval kümnendil kodulaenuvõtjatele olulise rahalise võidu."
+      },
+      {
+        "bracket": "Kõrge sissetulek (üle 2500 €)",
+        "sentiment": "winner",
+        "estimatedEffect": "Lihtsam investeerimine ja odavamad laenud",
+        "explanation": "Valuutavahetuskulude kadumine ja madalamad intressimäärad toetasid säästmist, reisimist ja kinnisvarainvesteeringuid."
+      },
+      {
+        "bracket": "Ettevõtlus- ja kapitalitulu",
+        "sentiment": "winner",
+        "estimatedEffect": "Suurim otsene võit (eksport ja usaldus)",
+        "explanation": "Eksportivate ettevõtete valuutarisk ja tehingukulud kadusid ning Eesti riigireiting tõusis."
+      }
+    ],
+    "everydayExample": "15 646 krooni suurune palk muutus 1. jaanuaril 2011 täpselt 1000 euroks; samal ajal kadus eurodes võetud kodulaenude valuutarisk.",
+    "caveat": "Eurole üleminekuga kaasnenud hinnatõusutunnet võimendas samal ajal toimunud ülemaailmne toidu- ja kütusehindade tõus."
+  },
+  {
+    "id": "rahareform-eesti-kroon-1992",
+    "year": 1992,
+    "government": "Vähi I valitsus",
+    "parties": ["Rahvarinne", "Eesti Koonderakond"],
+    "origin": "siseriiklik",
+    "originNote": "Taasiseseisvunud Eesti siseriiklik rahareform oma valuuta taastamiseks.",
+    "title": "Rahareform — Eesti krooni kasutuselevõtmine",
+    "code": "RT 1992, 21, 299",
+    "status": "Jõustunud",
+    "effectiveDate": "20.06.1992",
+    "category": "Maksud",
+    "sourceUrl": "https://www.riigiteataja.ee/akt/28574",
+    "sourceLabel": "Riigi Teataja",
+    "analyzedAt": "2026-12-20",
+    "isSample": true,
+    "oneLineSummary": "Eesti loobus hüperinflatsioonis Nõukogude rublast ja võttis kasutusele stabiilse, Saksa margaga seotud Eesti krooni (1 DEM = 8 EEK).",
+    "whyPassed": "1992. aasta alguses ületas rubla inflatsioon 1000% aastas, poodides valitses kaupade puudus ja majandus ei saanud iseseisvalt toimida ilma oma stabiilse rahata.",
+    "keyChanges": [
+      {
+        "title": "1500 rubla vahetamine 150 krooniks",
+        "detail": "Iga elanik sai sooduskursiga (10 rubla = 1 kroon) vahetada kuni 1500 rubla (150 krooni); ülejäänud sularaha vahetati kursiga 50:1."
+      },
+      {
+        "title": "Valuutakomitee süsteem",
+        "detail": "Kõik käibele lastud kroonid olid 100% kaetud Eesti Panga kulla- ja välisvaluutareservidega."
+      }
+    ],
+    "walletImpacts": [
+      {
+        "bracket": "Madal sissetulek (kuni 1200 €)",
+        "sentiment": "winner",
+        "estimatedEffect": "Hüperinflatsiooni lõpp ja kaubad poodides",
+        "explanation": "Kuigi varasemad rublasäästud olid juba väärtuse kaotanud, peatas kroon ostujõu igapäevase sulamise ja täitis poeletid kaupadega."
+      },
+      {
+        "bracket": "Keskmine sissetulek (1200–2500 €)",
+        "sentiment": "winner",
+        "estimatedEffect": "Stabiilne palk ja väärtuse säilimine",
+        "explanation": "Inimesed said hakata teenima päris väärtusega raha, mille eest sai vabalt osta kaupu ja planeerida pere eelarvet."
+      },
+      {
+        "bracket": "Kõrge sissetulek (üle 2500 €)",
+        "sentiment": "winner",
+        "estimatedEffect": "Vaba valuutavahetus ja majanduskasv",
+        "explanation": "Konverteeritav valuuta avas võimalused rahvusvaheliseks kaubanduseks ja vara kogumiseks."
+      },
+      {
+        "bracket": "Ettevõtlus- ja kapitalitulu",
+        "sentiment": "winner",
+        "estimatedEffect": "Alus kaasaegsele turumajandusele",
+        "explanation": "Ettevõtted said teha väliskaubandust, arveldada stabiilses valuutas ja kaasata välisinvesteeringuid."
+      }
+    ],
+    "everydayExample": "Juunis 1992 seisis kogu Eesti rahvas järjekorras, et vahetada 1500 rubla 150 Eesti krooni vastu — juba järgmistel nädalatel kadusid tühjad poeletid.",
+    "caveat": "Rahareformi peetakse üheks Eesti majandusedu olulisimaks vundamendikiviks, kuigi üleminekuaastad olid sotsiaalselt keerulised."
+  }
+]
