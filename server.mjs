@@ -32,6 +32,7 @@ const HOST = process.env.HOST || '127.0.0.1';
 const ADMIN_TOKEN = (process.env.ADMIN_TOKEN || '').trim();
 const PUBLIC_DIR = path.join(__dirname, 'public');
 const DATA_FILE = path.join(__dirname, 'data', 'laws.json');
+const TAXES_FILE = path.join(__dirname, 'data', 'taxes.json');
 const REPORTS_FILE = path.join(__dirname, 'data', 'reports.json');
 
 const MIME_TYPES = {
@@ -405,6 +406,11 @@ const server = http.createServer(async (req, res) => {
     if (url.pathname === '/api/laws' && req.method === 'GET') {
       const laws = await readJsonFile(DATA_FILE, []);
       return sendJson(res, 200, { laws });
+    }
+
+    if (url.pathname === '/api/taxes' && req.method === 'GET') {
+      const taxes = await readJsonFile(TAXES_FILE, { ratesHistory: [], taxCalendar: [] });
+      return sendJson(res, 200, taxes);
     }
 
     if (url.pathname === '/api/riigikogu/latest' && req.method === 'GET') {

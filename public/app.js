@@ -36,6 +36,8 @@ const CURRENT_YEAR = 2026;
 const state = {
   view: 'feed',
   laws: [],
+  taxes: { ratesHistory: [], taxCalendar: [] },
+  selectedTaxType: 'Kõik',
   selectedFeedYear: 'all',
   selectedBracket: 'Kõik sissetulekud',
   search: '',
@@ -51,6 +53,7 @@ const state = {
 
 // DOM elements
 const viewFeed = document.getElementById('view-feed');
+const viewTaxes = document.getElementById('view-taxes');
 const viewAnalytics = document.getElementById('view-analytics');
 const lawsSections = document.getElementById('laws-sections');
 const resultsCount = document.getElementById('results-count');
@@ -116,12 +119,15 @@ function updateAiStatusUI() {
 function switchView(nextView) {
   state.view = nextView;
   viewFeed.hidden = nextView !== 'feed';
+  viewTaxes.hidden = nextView !== 'taxes';
   viewAnalytics.hidden = nextView !== 'analytics';
   document.querySelectorAll('.nav-btn').forEach((btn) => {
     btn.classList.toggle('is-active', btn.dataset.view === nextView);
   });
   if (nextView === 'analytics') {
     renderAnalytics();
+  } else if (nextView === 'taxes') {
+    renderTaxesView();
   }
 }
 
@@ -422,6 +428,228 @@ function renderLaws() {
       lawsSections.appendChild(buildFeedGroup(`${yr} — Menetluses olevad eelnõud`, pending));
     }
   }
+}
+
+// ========================
+// TAXES VIEW (1991-2026)
+// ========================
+
+function calc2024MonthlyIncomeTax(gross) {
+  // 2024 rules: 20% income tax, 654 € tax-free up to 1200 €, linear fade to 0 at 2100 €
+  // Simplified: deduct 3.6% (1.6% unemployment + 2% II pillar) before tax
+  const taxableBase = gross * (1 - 0.036);
+  let taxFree = 654;
+  if (gross > 1200) {
+    taxFree = Math.max(0, 654 - (654 / 900) * (gross - 1200));
+  }
+  return Math.max(0, taxableBase - taxFree) * 0.2;
+}
+
+function calc2026MonthlyIncomeTax(gross) {
+  // 2026 rules: 22% income tax, flat 700 € tax-free for everyone
+  const taxableBase = gross * (1 - 0.036);
+  return Math.max(0, taxableBase - 700) * 0.22;
+}
+
+function renderTaxCalculator() {
+  const salary = Number(document.getElementById('calc-salary').value);
+  const spend = Number(document.getElementById('calc-spend').value);
+  const carTax = Number(document.getElementById('calc-car').value);
+
+  document.getElementById('calc-salary-val').textContent = `${salary} €`;
+  document.getElementById('calc-spend-val').textContent = `${spend} €`;
+  document.getElementById('calc-car-val').textContent = `${carTax} € / aastas`;
+
+  const tax2024 = calc2024MonthlyIncomeTax(salary);
+  const tax2026 = calc2026MonthlyIncomeTax(salary);
+  const incomeTaxDiffYear = Math.round((tax2024 - tax2026) * 12); // positive = user wins
+
+  // VAT increase 22% -> 24% increases final prices by (1.24 / 1.22 - 1) = 1.639%
+  const vatCostYear = -Math.round(spend * 12 * (1.24 / 1.22 - 1));
+  const carCostYear = -carTax;
+
+  const totalYear = incomeTaxDiffYear + vatCostYear + carCostYear;
+  const totalMonth = Math.round(totalYear / 12);
+
+  const fmt = (n) => `${n > 0 ? '+' : ''}${n} €`;
+
+  const out = document.getElementById('calc-results');
+  out.replaceChildren();
+
+  const totalBox = el(
+    'div',
+    `calc-total ${totalYear >= 0 ? 'calc-total--winner' : 'calc-total--loser'}`
+  );
+  totalBox.appendChild(el('strong', '', `${fmt(totalYear)} / aastas (${fmt(totalMonth)} / kuus)`));
+  totalBox.appendChild(
+    el(
+      'span',
+      '',
+      totalYear >= 0
+        ? 'Hinnanguline rahaline võit võrreldes 2024. aastaga (maksuküüru kaotamine kaalub muud tõusud üles).'
+        : 'Hinnanguline lisakulu võrreldes 2024. aastaga (käibemaksu, tulumaksu ja/või automaksu koosmõju).'
+    )
+  );
+  out.appendChild(totalBox);
+
+  const breakdown = el('div', 'calc-breakdown');
+  const rows = [
+    { label: 'Tulumaks (maksuküüru kaotamine vs 22% määr)', val: incomeTaxDiffYear },
+    { label: 'Käibemaksu tõus (22% → 24%)', val: vatCostYear },
+    { label: 'Mootorsõidukimaks (aastamaks)', val: carCostYear },
+  ];
+  for (const r of rows) {
+    const line = el('div', 'calc-line');
+    line.appendChild(el('span', '', r.label));
+    line.appendChild(
+      el('span', r.val >= 0 ? 'calc-val--pos' : 'calc-val--neg', `${fmt(r.val)} / a`)
+    );
+    breakdown.appendChild(line);
+  }
+  out.appendChild(breakdown);
+  out.appendChild(
+    el(
+      'p',
+      'field-hint',
+      'Lihtsustatud hinnang palgatöötajale (eeldab 2% II sammast ja 1,6% töötuskindlustust; ei sisalda aktsiisitõuse ega auto registreerimistasu).'
+    )
+  );
+}
+
+function renderTaxHistoryChart() {
+  const history = state.taxes.ratesHistory || [];
+  const wrap = document.getElementById('tax-history-chart');
+  const tbody = document.getElementById('tax-history-tbody');
+  wrap.replaceChildren();
+  tbody.replaceChildren();
+
+  if (!history.length) return;
+
+  // Dual-line SVG chart (1991-2026)
+  const svgNS = 'http://www.w3.org/2000/svg';
+  const W = 760;
+  const H = 250;
+  const pad = { top: 22, right: 26, bottom: 34, left: 44 };
+  const plotW = W - pad.left - pad.right;
+  const plotH = H - pad.top - pad.bottom;
+
+  const svg = document.createElementNS(svgNS, 'svg');
+  svg.setAttribute('viewBox', `0 0 ${W} ${H}`);
+  svg.setAttribute('class', 'quadrant-svg');
+  svg.setAttribute('role', 'img');
+  svg.setAttribute('aria-label', 'Eesti käibemaksu ja tulumaksu määrade ajalugu 1991–2026');
+
+  const mk = (tag, attrs, text) => {
+    const n = document.createElementNS(svgNS, tag);
+    for (const [k, v] of Object.entries(attrs)) n.setAttribute(k, String(v));
+    if (text !== undefined) n.textContent = text;
+    return n;
+  };
+
+  const xOf = (yr) => pad.left + ((yr - 1991) / (2026 - 1991)) * plotW;
+  const yOf = (pct) => pad.top + plotH - (pct / 30) * plotH;
+
+  // Horizontal grid lines (0%, 10%, 20%, 30%)
+  for (const pct of [0, 10, 20, 30]) {
+    const y = yOf(pct);
+    svg.appendChild(mk('line', { x1: pad.left, y1: y, x2: pad.left + plotW, y2: y, stroke: 'var(--border)', 'stroke-dasharray': pct === 0 ? '' : '3 3' }));
+    svg.appendChild(mk('text', { x: pad.left - 8, y: y + 4, 'text-anchor': 'end', fill: 'var(--text-soft)', 'font-size': '10' }, `${pct}%`));
+  }
+
+  // Year ticks
+  for (const yr of [1991, 1995, 2000, 2005, 2010, 2015, 2020, 2026]) {
+    const x = xOf(yr);
+    svg.appendChild(mk('text', { x, y: H - 10, 'text-anchor': 'middle', fill: 'var(--text-soft)', 'font-size': '10' }, String(yr)));
+  }
+
+  const buildStepPath = (field) => {
+    let d = '';
+    history.forEach((pt, idx) => {
+      const x = xOf(pt.year);
+      const y = yOf(pt[field]);
+      if (idx === 0) {
+        d += `M ${x} ${y}`;
+      } else {
+        const prevY = yOf(history[idx - 1][field]);
+        d += ` L ${x} ${prevY} L ${x} ${y}`;
+      }
+    });
+    return d;
+  };
+
+  svg.appendChild(mk('path', { d: buildStepPath('incomeTax'), fill: 'none', stroke: 'var(--accent)', 'stroke-width': 2.5 }));
+  svg.appendChild(mk('path', { d: buildStepPath('vat'), fill: 'none', stroke: 'var(--loser)', 'stroke-width': 2.5 }));
+
+  // Dots with tooltips
+  for (const pt of history) {
+    const x = xOf(pt.year);
+    const c1 = mk('circle', { cx: x, cy: yOf(pt.incomeTax), r: 4, fill: 'var(--accent)', stroke: 'var(--surface)', 'stroke-width': 1.5 });
+    c1.appendChild(mk('title', {}, `${pt.year}: Tulumaks ${pt.incomeTaxNote} (${pt.event})`));
+    svg.appendChild(c1);
+
+    const c2 = mk('circle', { cx: x, cy: yOf(pt.vat), r: 4, fill: 'var(--loser)', stroke: 'var(--surface)', 'stroke-width': 1.5 });
+    c2.appendChild(mk('title', {}, `${pt.year}: Käibemaks ${pt.vat}% (${pt.event})`));
+    svg.appendChild(c2);
+  }
+
+  wrap.appendChild(svg);
+
+  // Table rows (newest first)
+  for (const pt of [...history].reverse()) {
+    const tr = el('tr');
+    tr.appendChild(el('td', '', String(pt.year)));
+    tr.appendChild(el('td', '', `${pt.vat}%`));
+    tr.appendChild(el('td', '', pt.incomeTaxNote));
+    tr.appendChild(el('td', '', `${pt.taxFreeEur} €`));
+    tr.appendChild(el('td', '', pt.event));
+    tbody.appendChild(tr);
+  }
+}
+
+function renderTaxCalendar() {
+  const events = state.taxes.taxCalendar || [];
+  const types = ['Kõik', ...new Set(events.map((e) => e.type))];
+
+  const chipsEl = document.getElementById('tax-type-chips');
+  chipsEl.replaceChildren();
+  for (const type of types) {
+    const active = state.selectedTaxType === type;
+    const btn = el('button', `chip${active ? ' is-active' : ''}`, type);
+    btn.type = 'button';
+    btn.setAttribute('aria-pressed', String(active));
+    btn.addEventListener('click', () => {
+      state.selectedTaxType = type;
+      renderTaxCalendar();
+    });
+    chipsEl.appendChild(btn);
+  }
+
+  const listEl = document.getElementById('tax-calendar-list');
+  listEl.replaceChildren();
+  const filtered =
+    state.selectedTaxType === 'Kõik'
+      ? events
+      : events.filter((e) => e.type === state.selectedTaxType);
+
+  for (const ev of filtered) {
+    const card = el('article', `tax-event-card${ev.direction === 'down' ? ' tax-event-card--down' : ''}`);
+    const badges = el('div', 'card-badges');
+    badges.appendChild(el('span', 'badge badge--date', ev.date));
+    badges.appendChild(el('span', 'badge', ev.type));
+    badges.appendChild(el('span', 'badge', ev.origin));
+    card.appendChild(badges);
+
+    card.appendChild(el('h3', '', ev.title));
+    card.appendChild(el('span', 'tax-change-pill', ev.change));
+    card.appendChild(el('p', '', ev.impact));
+    listEl.appendChild(card);
+  }
+}
+
+function renderTaxesView() {
+  renderTaxCalculator();
+  renderTaxHistoryChart();
+  renderTaxCalendar();
 }
 
 // ========================
@@ -1143,18 +1371,22 @@ function setAnalyzeTab(tabName) {
 
 async function loadInitialData() {
   try {
-    const [healthRes, lawsRes] = await Promise.all([
+    const [healthRes, lawsRes, taxesRes] = await Promise.all([
       fetch('/api/health'),
       fetch('/api/laws'),
+      fetch('/api/taxes'),
     ]);
     const health = await healthRes.json();
     const data = await lawsRes.json();
+    const taxes = await taxesRes.json();
     state.hasServerGeminiKey = Boolean(health.hasServerGeminiKey);
     state.laws = data.laws || [];
+    state.taxes = taxes || { ratesHistory: [], taxCalendar: [] };
     updateAiStatusUI();
     renderFeedYearControls();
     renderLaws();
     if (state.view === 'analytics') renderAnalytics();
+    if (state.view === 'taxes') renderTaxesView();
 
     const requestedLawId = new URLSearchParams(window.location.search).get('seadus');
     if (requestedLawId) {
@@ -1169,6 +1401,10 @@ async function loadInitialData() {
 function bindEvents() {
   document.querySelectorAll('.nav-btn').forEach((btn) => {
     btn.addEventListener('click', () => switchView(btn.dataset.view));
+  });
+
+  ['calc-salary', 'calc-spend', 'calc-car'].forEach((id) => {
+    document.getElementById(id).addEventListener('input', renderTaxCalculator);
   });
 
   searchInput.addEventListener('input', (e) => {

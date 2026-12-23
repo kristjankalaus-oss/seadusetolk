@@ -30,7 +30,8 @@
 
         <nav class="main-nav" aria-label="Peamine navigeerimine">
           <button type="button" class="nav-btn is-active" data-view="feed">Seaduste voog</button>
-          <button type="button" class="nav-btn" data-view="analytics">Ajalugu &amp; graafikud (1991–2026)</button>
+          <button type="button" class="nav-btn" data-view="taxes">Maksumuudatused</button>
+          <button type="button" class="nav-btn" data-view="analytics">Ajalugu &amp; graafikud</button>
         </nav>
 
         <div class="header-actions">
@@ -137,6 +138,97 @@
             <div id="laws-sections" class="laws-sections" aria-live="polite">
               <!-- aastate ja staatuste kaupa sektsioonid täidetakse JS-iga -->
             </div>
+          </div>
+        </section>
+      </div>
+
+      <div id="view-taxes" hidden>
+        <section class="analytics-section">
+          <div class="container">
+            <div class="analytics-header">
+              <p class="eyebrow">Maksud, aktsiisid ja lõivud · 1991–2026</p>
+              <h1>Kuidas maksumuudatused sinu rahakotti mõjutavad?</h1>
+              <p class="hero-lead">
+                Arvuta kiiresti viimaste maksumuudatuste mõju oma eelarvele, vaata Eesti maksumäärade ajalugu taasiseseisvumisest tänaseni ning sirvi maksumuudatuste kalendrit.
+              </p>
+            </div>
+
+            <!-- 1. Rahakoti kalkulaator (2024 vs 2026) -->
+            <article class="chart-card">
+              <div class="chart-card-head">
+                <div>
+                  <h2>1. Kiire rahakoti kalkulaator (2024 vs 2026)</h2>
+                  <p class="chart-subtitle">Hinnanguline mõju võrreldes 2024. aastaga: tulumaks 20% → 22% + maksuküüru kaotamine (700 €), käibemaks 22% → 24% ja automaks.</p>
+                </div>
+              </div>
+              <div class="calc-grid">
+                <div class="calc-inputs">
+                  <div class="calc-field">
+                    <div class="calc-label-row">
+                      <label for="calc-salary">Igakuine brutopalk</label>
+                      <strong id="calc-salary-val">1900 €</strong>
+                    </div>
+                    <input type="range" id="calc-salary" min="700" max="5000" step="50" value="1900" />
+                  </div>
+                  <div class="calc-field">
+                    <div class="calc-label-row">
+                      <label for="calc-spend">Igakuine tarbimiskorv (toit, teenused, kütus)</label>
+                      <strong id="calc-spend-val">950 €</strong>
+                    </div>
+                    <input type="range" id="calc-spend" min="300" max="3000" step="50" value="950" />
+                  </div>
+                  <div class="calc-field">
+                    <div class="calc-label-row">
+                      <label for="calc-car">Sõiduauto aastamaks (0 €, kui autot pole)</label>
+                      <strong id="calc-car-val">110 € / aastas</strong>
+                    </div>
+                    <input type="range" id="calc-car" min="0" max="600" step="10" value="110" />
+                  </div>
+                </div>
+                <div id="calc-results" class="calc-results"></div>
+              </div>
+            </article>
+
+            <!-- 2. Maksumäärade ajalugu 1991-2026 -->
+            <article class="chart-card">
+              <div class="chart-card-head">
+                <div>
+                  <h2>2. Eesti maksumäärade ajalugu (1991–2026)</h2>
+                  <p class="chart-subtitle">Käibemaksu (KM) ja üksikisiku tulumaksu (TM) standardmäärade muutus taasiseseisvumisest tänaseni.</p>
+                </div>
+                <div class="legend">
+                  <span class="legend-item"><i class="dot" style="background: var(--loser)"></i> Käibemaks (%)</span>
+                  <span class="legend-item"><i class="dot" style="background: var(--accent)"></i> Tulumaks (%)</span>
+                </div>
+              </div>
+              <div id="tax-history-chart" class="quadrant-wrap"></div>
+              <div class="table-scroll">
+                <table class="tax-table">
+                  <thead>
+                    <tr>
+                      <th>Aasta</th>
+                      <th>Käibemaks</th>
+                      <th>Tulumaks</th>
+                      <th>Maksuvaba tulu / kuus</th>
+                      <th>Oluline muudatus</th>
+                    </tr>
+                  </thead>
+                  <tbody id="tax-history-tbody"></tbody>
+                </table>
+              </div>
+            </article>
+
+            <!-- 3. Maksumuudatuste ja aktsiiside kalender -->
+            <article class="chart-card">
+              <div class="chart-card-head">
+                <div>
+                  <h2>3. Maksumuudatuste, aktsiiside ja lõivude kalender</h2>
+                  <p class="chart-subtitle">Konkreetsed kuupäevad ja määrad, mis mõjutavad hindu, palku ja kohalikke makse.</p>
+                </div>
+              </div>
+              <div id="tax-type-chips" class="chips" role="group" aria-label="Filtreeri maksuliigi järgi"></div>
+              <div id="tax-calendar-list" class="tax-calendar-list"></div>
+            </article>
           </div>
         </section>
       </div>

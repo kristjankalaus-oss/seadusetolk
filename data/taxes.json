@@ -1,0 +1,111 @@
+{
+  "ratesHistory": [
+    { "year": 1991, "vat": 10, "incomeTax": 24, "incomeTaxNote": "Astmeline 16%–33%", "taxFreeEur": 10, "event": "Taasiseseisvumine, astmeline tulumaks" },
+    { "year": 1992, "vat": 18, "incomeTax": 24, "incomeTaxNote": "Astmeline 16%–33%", "taxFreeEur": 11, "event": "Käibemaks tõusis 18%-le, Eesti kroon" },
+    { "year": 1994, "vat": 18, "incomeTax": 26, "incomeTaxNote": "Ühetaoline 26%", "taxFreeEur": 19, "event": "Ühetaoline tulumaks 26%" },
+    { "year": 2000, "vat": 18, "incomeTax": 26, "incomeTaxNote": "Ettevõtete jaotamata kasum 0%", "taxFreeEur": 51, "event": "Ettevõtete 0% reinvesteeritud kasumi maks" },
+    { "year": 2005, "vat": 18, "incomeTax": 24, "incomeTaxNote": "24%", "taxFreeEur": 109, "event": "Tulumaksu järkjärguline langetamine" },
+    { "year": 2006, "vat": 18, "incomeTax": 23, "incomeTaxNote": "23%", "taxFreeEur": 128, "event": "Tulumaks 23%" },
+    { "year": 2007, "vat": 18, "incomeTax": 22, "incomeTaxNote": "22%", "taxFreeEur": 128, "event": "Tulumaks 22%" },
+    { "year": 2008, "vat": 18, "incomeTax": 21, "incomeTaxNote": "21%", "taxFreeEur": 144, "event": "Tulumaks 21%" },
+    { "year": 2009, "vat": 20, "incomeTax": 21, "incomeTaxNote": "21%", "taxFreeEur": 144, "event": "Majanduskriisi käibemaksutõus 18% → 20%" },
+    { "year": 2015, "vat": 20, "incomeTax": 20, "incomeTaxNote": "20%", "taxFreeEur": 154, "event": "Tulumaks langes 20%-le" },
+    { "year": 2018, "vat": 20, "incomeTax": 20, "incomeTaxNote": "20% + maksuküür", "taxFreeEur": 500, "event": "500 € astmeline maksuvaba tulu" },
+    { "year": 2023, "vat": 20, "incomeTax": 20, "incomeTaxNote": "20% + maksuküür", "taxFreeEur": 654, "event": "Maksuvaba tulu tõus 654 €-le" },
+    { "year": 2024, "vat": 22, "incomeTax": 20, "incomeTaxNote": "20% + maksuküür", "taxFreeEur": 654, "event": "Käibemaksu tõus 20% → 22%" },
+    { "year": 2025, "vat": 24, "incomeTax": 22, "incomeTaxNote": "22%", "taxFreeEur": 654, "event": "Tulumaks 22%, KM 24% (juulist), automaks" },
+    { "year": 2026, "vat": 24, "incomeTax": 22, "incomeTaxNote": "22% + ühtne 700 €", "taxFreeEur": 700, "event": "Maksuküüru kaotamine, ühtne 700 € maksuvaba tulu" }
+  ],
+  "taxCalendar": [
+    {
+      "date": "01.01.2026",
+      "year": 2026,
+      "type": "Tulumaks",
+      "title": "Maksuküüru kaotamine ja ühtne 700 € maksuvaba tulu",
+      "change": "0–654 € → 700 € kõigile",
+      "direction": "down",
+      "origin": "Eesti algatus",
+      "impact": "Keskmise ja kõrgema palgaga töötajatele jääb kätte kuni 100–130 € kuus rohkem; alla 1200 € palga puhul on muutus väike."
+    },
+    {
+      "date": "01.01.2026",
+      "year": 2026,
+      "type": "Maamaks ja lõivud",
+      "title": "Maamaksu aastase tõusu piirmäära suurendamine",
+      "change": "Kuni 10% → kuni 50–100% aastas (KOV otsusel)",
+      "direction": "up",
+      "origin": "Eesti algatus",
+      "impact": "Kohalikud omavalitsused said õiguse tõsta maamaksu kiiremini; kodualuse maa soodustus muutus pindalapõhisest summapõhiseks."
+    },
+    {
+      "date": "01.05.2026",
+      "year": 2026,
+      "type": "Aktsiisid",
+      "title": "Kütuse-, elektri- ja gaasiaktsiisi järgmine tõusuaste",
+      "change": "Bensiin +5%, diisel ja elekter järkjärguline tõus",
+      "direction": "up",
+      "origin": "Eesti algatus",
+      "impact": "Tõstab kütuse liitrihinda mõne sendi võrra ning mõjutab kaudselt transpordi- ja toiduhindu."
+    },
+    {
+      "date": "01.07.2025",
+      "year": 2025,
+      "type": "Käibemaks",
+      "title": "Üldise käibemaksu tõus 24 protsendini",
+      "change": "22% → 24%",
+      "direction": "up",
+      "origin": "Eesti algatus",
+      "impact": "Tõstab enamiku kaupade ja teenuste lõpphinda ~1,64% (u 20–35 € kuus keskmise pere kohta)."
+    },
+    {
+      "date": "01.01.2025",
+      "year": 2025,
+      "type": "Tulumaks",
+      "title": "Üksikisiku ja ettevõtte tulumaksumäära tõus",
+      "change": "20% → 22%",
+      "direction": "up",
+      "origin": "Eesti algatus",
+      "impact": "Vähendab palgatöötajate netopalka u 2% maksustatavalt osalt ning tõstab dividendide maksukulu."
+    },
+    {
+      "date": "01.01.2025",
+      "year": 2025,
+      "type": "Automaks",
+      "title": "Mootorsõidukimaks ja registreerimistasu",
+      "change": "0 € → alates 50 €/aastas + reg. tasu",
+      "direction": "up",
+      "origin": "EL + Eesti valik",
+      "impact": "Iga-aastane püsikulu kõigile sõidukiomanikele ning ühekordne tasu auto esmaregistreerimisel või esimesel müügil."
+    },
+    {
+      "date": "01.01.2025",
+      "year": 2025,
+      "type": "Käibemaks",
+      "title": "Majutuse ja ajakirjanduse soodusmäärade tõus",
+      "change": "Majutus 9% → 13%, ajakirjandus 5% → 9%",
+      "direction": "up",
+      "origin": "Eesti algatus",
+      "impact": "Kallinesid siseturismi ööbimised ja ajalehtede-ajakirjade tellimused."
+    },
+    {
+      "date": "01.01.2025",
+      "year": 2025,
+      "type": "Aktsiisid",
+      "title": "Alkoholi- ja tubakaaktsiisi tõus",
+      "change": "+5% (2025 ja 2026 täiendavad tõusud)",
+      "direction": "up",
+      "origin": "Eesti algatus",
+      "impact": "Kõrgemad jaehinnad alkohoolsetele jookidele ja tubakatoodetele."
+    },
+    {
+      "date": "01.01.2024",
+      "year": 2024,
+      "type": "Käibemaks",
+      "title": "Käibemaksu tõus 20%-lt 22%-le",
+      "change": "20% → 22%",
+      "direction": "up",
+      "origin": "Eesti algatus",
+      "impact": "Esimene etapp käibemaksutõusudest, mis tõstis igapäevaste ostude hinda ~1,67%."
+    }
+  ]
+}
